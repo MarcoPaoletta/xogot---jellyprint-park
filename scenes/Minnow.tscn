@@ -21,24 +21,29 @@ roughness = 0.56
 [node name="Eye" type="MeshInstance3D" parent="." unique_id=1606083185]
 transform = Transform3D(0.66, 0, 0, 0, 0.12, 0, 0, 0, 0.66, 2.26, 0.044, -0.17)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Glint" type="MeshInstance3D" parent="." unique_id=952496606]
 transform = Transform3D(0.19, 0, 0, 0, 0.045, 0, 0, 0, 0.19, 2.16, 0.112, -0.26)
 material_override = SubResource("StandardMaterial3D_ourpv")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Bubble" type="MeshInstance3D" parent="." unique_id=1975913344]
 transform = Transform3D(0.34, 0, 0, 0, 0.1, 0, 0, 0, 0.34, 3, 0.04, -1.37)
 material_override = SubResource("StandardMaterial3D_qvvmb")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Bubble2" type="MeshInstance3D" parent="." unique_id=1584581112]
 transform = Transform3D(0.2856, 0, 0, 0, 0.084, 0, 0, 0, 0.2856, 3.33, 0.04, -1.89)
 material_override = SubResource("StandardMaterial3D_qvvmb")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Bubble3" type="MeshInstance3D" parent="." unique_id=70708813]
 transform = Transform3D(0.23120001, 0, 0, 0, 0.068, 0, 0, 0, 0.23120001, 3.66, 0.04, -2.41)
 material_override = SubResource("StandardMaterial3D_qvvmb")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")

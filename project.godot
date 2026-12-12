@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Jellyprint Park"
-run/main_scene="res://scenes/Main.tscn"
+run/main_scene="uid://dvaige77mi10a"
 config/features=PackedStringArray("4.8", "Mobile")
 run/max_fps=60
 
@@ -24,6 +24,8 @@ window/stretch/mode="viewport"
 [rendering]
 
 renderer/rendering_method="mobile"
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1
 anti_aliasing/quality/msaa_3d=1
 
 [xogot]

@@ -84,84 +84,101 @@ _surfaces = [{
 [node name="Eye" type="MeshInstance3D" parent="." unique_id=1399320394]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.02, 0.052, -0.58)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_6gtfw")
 
 [node name="Glint" type="MeshInstance3D" parent="." unique_id=1830259213]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.106, 0.112, -0.675)
 material_override = SubResource("StandardMaterial3D_bsftj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_i0qp3")
 
 [node name="Cheek" type="MeshInstance3D" parent="." unique_id=2087456699]
 transform = Transform3D(0.5, 0, 0, 0, 0.058, 0, 0, 0, 0.22, -1.61, 0.014, 0.047)
 material_override = SubResource("StandardMaterial3D_au511")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Dimple" type="MeshInstance3D" parent="." unique_id=542104302]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.503, 0.05, 0.33)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_opiuk")
 
 [node name="Eye2" type="MeshInstance3D" parent="." unique_id=572453857]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.02, 0.052, -0.58)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_6gtfw")
 
 [node name="Glint2" type="MeshInstance3D" parent="." unique_id=1107748641]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.934, 0.112, -0.675)
 material_override = SubResource("StandardMaterial3D_bsftj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_i0qp3")
 
 [node name="Cheek2" type="MeshInstance3D" parent="." unique_id=262484927]
 transform = Transform3D(0.5, 0, 0, 0, 0.058, 0, 0, 0, 0.22, 1.61, 0.014, 0.047)
 material_override = SubResource("StandardMaterial3D_au511")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Dimple2" type="MeshInstance3D" parent="." unique_id=691031187]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.503, 0.05, 0.33)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_opiuk")
 
 [node name="Grin" type="MeshInstance3D" parent="." unique_id=249573765]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0.59)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_2hgnk")
 
 [node name="Ray" type="MeshInstance3D" parent="." unique_id=551943054]
 transform = Transform3D(0.9238795, 0, -0.38268346, 0, 1, 0, 0.38268346, 0, 0.9238795, 3.5015035, 0.04, 1.4503702)
 material_override = SubResource("StandardMaterial3D_xelb8")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_iawms")
 
 [node name="Ray2" type="MeshInstance3D" parent="." unique_id=468349000]
 transform = Transform3D(0.38268343, 0, -0.9238795, 0, 1, 0, 0.9238795, 0, 0.38268343, 1.4503702, 0.04, 3.5015035)
 material_override = SubResource("StandardMaterial3D_xelb8")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_iawms")
 
 [node name="Ray3" type="MeshInstance3D" parent="." unique_id=287502260]
 transform = Transform3D(-0.3826834, 0, -0.92387956, 0, 1, 0, 0.92387956, 0, -0.3826834, -1.4503702, 0.04, 3.5015035)
 material_override = SubResource("StandardMaterial3D_xelb8")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_iawms")
 
 [node name="Ray4" type="MeshInstance3D" parent="." unique_id=150076330]
 transform = Transform3D(-0.9238795, 0, -0.3826835, 0, 1, 0, 0.3826835, 0, -0.9238795, -3.5015035, 0.04, 1.4503702)
 material_override = SubResource("StandardMaterial3D_xelb8")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_iawms")
 
 [node name="Ray5" type="MeshInstance3D" parent="." unique_id=527077394]
 transform = Transform3D(-0.9238795, 0, 0.38268343, 0, 1, 0, -0.38268343, 0, -0.9238795, -3.5015035, 0.04, -1.4503702)
 material_override = SubResource("StandardMaterial3D_xelb8")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_iawms")
 
 [node name="Ray6" type="MeshInstance3D" parent="." unique_id=1398719439]
 transform = Transform3D(-0.38268358, 0, 0.9238795, 0, 1, 0, -0.9238795, 0, -0.38268358, -1.4503702, 0.04, -3.5015035)
 material_override = SubResource("StandardMaterial3D_xelb8")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_iawms")
 
 [node name="Ray7" type="MeshInstance3D" parent="." unique_id=1024798750]
 transform = Transform3D(0.3826836, 0, 0.92387944, 0, 1, 0, -0.92387944, 0, 0.3826836, 1.4503702, 0.04, -3.5015035)
 material_override = SubResource("StandardMaterial3D_xelb8")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_iawms")
 
 [node name="Ray8" type="MeshInstance3D" parent="." unique_id=706271053]
 transform = Transform3D(0.92387956, 0, 0.38268343, 0, 1, 0, -0.38268343, 0, 0.92387956, 3.5015035, 0.04, -1.4503702)
 material_override = SubResource("StandardMaterial3D_xelb8")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_iawms")

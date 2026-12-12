@@ -72,9 +72,9 @@ light_color = Color(1, 0.94509804, 0.85490197, 1)
 light_energy = 0.86
 shadow_enabled = true
 shadow_opacity = 0.68
-shadow_blur = 3.0
-directional_shadow_mode = 1
-directional_shadow_max_distance = 32.0
+shadow_blur = 1.55
+directional_shadow_mode = 0
+directional_shadow_max_distance = 24.0
 
 [node name="Afternoon" type="WorldEnvironment" parent="." unique_id=1541694562]
 environment = SubResource("Environment_q8u5g")
@@ -96,6 +96,8 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 theme = SubResource("Theme_fls4u")
 script = ExtResource("9_ft6cd")

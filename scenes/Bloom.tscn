@@ -29,24 +29,29 @@ _surfaces = [{
 [node name="Eye" type="MeshInstance3D" parent="." unique_id=101540461]
 transform = Transform3D(0.26, 0, 0, 0, 0.095, 0, 0, 0, 0.33, -0.44, 0.036, -1.21)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Glint" type="MeshInstance3D" parent="." unique_id=1088638725]
 transform = Transform3D(0.084, 0, 0, 0, 0.024, 0, 0, 0, 0.084, -0.47, 0.09, -1.26)
 material_override = SubResource("StandardMaterial3D_ourpv")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Eye2" type="MeshInstance3D" parent="." unique_id=137404341]
 transform = Transform3D(0.26, 0, 0, 0, 0.095, 0, 0, 0, 0.33, 0.44, 0.036, -1.21)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Glint2" type="MeshInstance3D" parent="." unique_id=931336386]
 transform = Transform3D(0.084, 0, 0, 0, 0.024, 0, 0, 0, 0.084, 0.41, 0.09, -1.26)
 material_override = SubResource("StandardMaterial3D_ourpv")
+cast_shadow = 0
 mesh = SubResource("SphereMesh_y4yub")
 
 [node name="Smile" type="MeshInstance3D" parent="." unique_id=701501456]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -0.76)
 material_override = SubResource("StandardMaterial3D_ld0la")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_rj635")

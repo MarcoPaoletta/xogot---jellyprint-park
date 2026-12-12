@@ -21,9 +21,11 @@ _surfaces = [{
 [node name="Beam" type="MeshInstance3D" parent="." unique_id=1723145263]
 transform = Transform3D(0.5, 0.70710677, 0.5, -0.70710677, 0, 0.70710677, 0.5, -0.70710677, 0.5, -2.05, 0.05, -2)
 material_override = SubResource("StandardMaterial3D_ourpv")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_i1uk5")
 
 [node name="Beam2" type="MeshInstance3D" parent="." unique_id=896511838]
 transform = Transform3D(0.5, 0.70710677, 0.5, -0.70710677, 0, 0.70710677, 0.5, -0.70710677, 0.5, -1.57, 0.05, -2.54)
 material_override = SubResource("StandardMaterial3D_ourpv")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_i1uk5")

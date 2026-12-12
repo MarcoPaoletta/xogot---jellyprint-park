@@ -40,216 +40,270 @@ roughness = 0.56
 
 [node name="Streamer" type="MeshInstance3D" parent="." unique_id=1196227379]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer2" type="MeshInstance3D" parent="." unique_id=1055888091]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer3" type="MeshInstance3D" parent="." unique_id=1598353219]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer4" type="MeshInstance3D" parent="." unique_id=1097170164]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer5" type="MeshInstance3D" parent="." unique_id=1513842988]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer6" type="MeshInstance3D" parent="." unique_id=2031513102]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer7" type="MeshInstance3D" parent="." unique_id=382775780]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer8" type="MeshInstance3D" parent="." unique_id=1915071783]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer9" type="MeshInstance3D" parent="." unique_id=1899850482]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer10" type="MeshInstance3D" parent="." unique_id=1199508324]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer11" type="MeshInstance3D" parent="." unique_id=1151178731]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer12" type="MeshInstance3D" parent="." unique_id=381124460]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer13" type="MeshInstance3D" parent="." unique_id=1114590878]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer14" type="MeshInstance3D" parent="." unique_id=728619120]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer15" type="MeshInstance3D" parent="." unique_id=1348477040]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer16" type="MeshInstance3D" parent="." unique_id=1317781500]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer17" type="MeshInstance3D" parent="." unique_id=314515420]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer18" type="MeshInstance3D" parent="." unique_id=1777774401]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer19" type="MeshInstance3D" parent="." unique_id=1990145351]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer20" type="MeshInstance3D" parent="." unique_id=156968390]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer21" type="MeshInstance3D" parent="." unique_id=1553447953]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer22" type="MeshInstance3D" parent="." unique_id=1932512531]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer23" type="MeshInstance3D" parent="." unique_id=190584521]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer24" type="MeshInstance3D" parent="." unique_id=1889625061]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer25" type="MeshInstance3D" parent="." unique_id=152370872]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer26" type="MeshInstance3D" parent="." unique_id=1793436094]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer27" type="MeshInstance3D" parent="." unique_id=1692276059]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer28" type="MeshInstance3D" parent="." unique_id=57297672]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer29" type="MeshInstance3D" parent="." unique_id=1278599901]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer30" type="MeshInstance3D" parent="." unique_id=232442817]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer31" type="MeshInstance3D" parent="." unique_id=1272260285]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer32" type="MeshInstance3D" parent="." unique_id=319659466]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer33" type="MeshInstance3D" parent="." unique_id=266748383]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer34" type="MeshInstance3D" parent="." unique_id=1557041467]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer35" type="MeshInstance3D" parent="." unique_id=1081879561]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer36" type="MeshInstance3D" parent="." unique_id=1772074834]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer37" type="MeshInstance3D" parent="." unique_id=673053225]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer38" type="MeshInstance3D" parent="." unique_id=1556702566]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer39" type="MeshInstance3D" parent="." unique_id=1314847838]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer40" type="MeshInstance3D" parent="." unique_id=1726920540]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer41" type="MeshInstance3D" parent="." unique_id=1815508542]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer42" type="MeshInstance3D" parent="." unique_id=216956708]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer43" type="MeshInstance3D" parent="." unique_id=1766820600]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer44" type="MeshInstance3D" parent="." unique_id=554462872]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer45" type="MeshInstance3D" parent="." unique_id=413098503]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer46" type="MeshInstance3D" parent="." unique_id=439220664]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer47" type="MeshInstance3D" parent="." unique_id=644368703]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer48" type="MeshInstance3D" parent="." unique_id=34666761]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer49" type="MeshInstance3D" parent="." unique_id=1173611423]
 material_override = SubResource("StandardMaterial3D_kmedj")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer50" type="MeshInstance3D" parent="." unique_id=167138905]
 material_override = SubResource("StandardMaterial3D_8m8bt")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer51" type="MeshInstance3D" parent="." unique_id=376061581]
 material_override = SubResource("StandardMaterial3D_ocuh4")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer52" type="MeshInstance3D" parent="." unique_id=1932420572]
 material_override = SubResource("StandardMaterial3D_ta64b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer53" type="MeshInstance3D" parent="." unique_id=1666225115]
 material_override = SubResource("StandardMaterial3D_53jdw")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")
 
 [node name="Streamer54" type="MeshInstance3D" parent="." unique_id=389240510]
 material_override = SubResource("StandardMaterial3D_0o463")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_tc3jy")

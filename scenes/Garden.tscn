@@ -337,11 +337,13 @@ buffer = PackedFloat32Array(1.56, 0, 0, -9.764228, 0, 1.5607466, 0, 0.25919998, 
 [node name="Lawn" type="MeshInstance3D" parent="." unique_id=1880087883]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.49, 0)
 material_override = SubResource("StandardMaterial3D_w2fwq")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_qox5u")
 
 [node name="Plaza" type="MeshInstance3D" parent="." unique_id=625926334]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.289, 0)
 material_override = SubResource("StandardMaterial3D_sym7b")
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_slxsa")
 
 [node name="Lamp" type="Node3D" parent="." unique_id=896035900 instance=ExtResource("1_8nvtl")]
@@ -1026,10 +1028,12 @@ multimesh = SubResource("MultiMesh_mn7r4")
 
 [node name="Foliage8" type="MultiMeshInstance3D" parent="." unique_id=1405733269]
 material_override = SubResource("StandardMaterial3D_jxhcq")
+cast_shadow = 0
 multimesh = SubResource("MultiMesh_gjnrw")
 
 [node name="Foliage9" type="MultiMeshInstance3D" parent="." unique_id=1069684509]
 material_override = SubResource("StandardMaterial3D_x7rb5")
+cast_shadow = 0
 multimesh = SubResource("MultiMesh_s1wq3")
 
 [node name="Foliage10" type="MultiMeshInstance3D" parent="." unique_id=765342861]
@@ -1054,10 +1058,12 @@ multimesh = SubResource("MultiMesh_ot025")
 
 [node name="Foliage15" type="MultiMeshInstance3D" parent="." unique_id=1275444651]
 material_override = SubResource("StandardMaterial3D_ourpv")
+cast_shadow = 0
 multimesh = SubResource("MultiMesh_huted")
 
 [node name="Foliage16" type="MultiMeshInstance3D" parent="." unique_id=1725642794]
 material_override = SubResource("StandardMaterial3D_vhibn")
+cast_shadow = 0
 multimesh = SubResource("MultiMesh_dhhy8")
 
 [node name="Foliage17" type="MultiMeshInstance3D" parent="." unique_id=1893144589]
@@ -1066,12 +1072,15 @@ multimesh = SubResource("MultiMesh_u5v1m")
 
 [node name="Foliage18" type="MultiMeshInstance3D" parent="." unique_id=317786380]
 material_override = SubResource("StandardMaterial3D_5l2em")
+cast_shadow = 0
 multimesh = SubResource("MultiMesh_ab52h")
 
 [node name="Foliage19" type="MultiMeshInstance3D" parent="." unique_id=951088656]
 material_override = SubResource("StandardMaterial3D_2neif")
+cast_shadow = 0
 multimesh = SubResource("MultiMesh_ufsak")
 
 [node name="Foliage20" type="MultiMeshInstance3D" parent="." unique_id=1747201491]
 material_override = SubResource("StandardMaterial3D_lecah")
+cast_shadow = 0
 multimesh = SubResource("MultiMesh_84k5x")

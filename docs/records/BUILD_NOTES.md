@@ -9,10 +9,15 @@ All times are local to Buenos Aires. The bundle's xo doctor, list and editor sta
 - A first test mirrored a bad mix formula. The Flower route found it at 22 of 32 cells. Fixed the mapping and asserted literal outcomes for all six orders. Corrected a controller expectation for consecutive fountain dips.
 - Initial swings and slide are small previews until earned. Other prizes appear on completion. Every park can be practiced directly.
 
+## Launch and performance
+- Specifying Main by path in ProjectSettings saved the desired path on disk, yet the editor still launched Park when no scene argument was supplied. A probe for the missing menu failed on the bare node. Setting the main scene to the Main resource UID with xo project setting set corrected default Run. Subsequent unqualified runs resolved Main.
+- Garden uses 20 MultiMesh groups. Small surface accents and floor indicators no longer cast shadows. The final light uses a single directional shadow map. See PERFORMANCE.md for captured frame distributions.
+- The event log includes failed visible actions and repeats. Campaign and QA entries cover the individual screenshots taken inside those calls. Each screenshot name appears in evidence/checks.md.
+
 ## Video moments
 - 20:58:33 · xo doctor, list and editor state confirmed Godot 4.8.0. --version unsupported.
 - 20:58:45 · xo editor screenshot · First capture attempt rejected the output flag
-- 20:58:45 · xo editor screenshot · First capture attempt rejected the output flag
+- 20:58:45 · xo eval · Confirm engine version through Engine.get_version_info()
 - 20:58:55 · xo editor screenshot · Empty editor had no scene yet
 - 20:58:56 · xo eval · Measure four Gobkit GLBs and animation lists
 - 20:59:07 · xo eval · Inspect Corgi skeleton hierarchy
@@ -56,3 +61,23 @@ All times are local to Buenos Aires. The bundle's xo doctor, list and editor sta
 - 21:19:22 · xo game eval · Exercise qa using viewport input
 - 21:19:47 · xo game eval · Exercise pace using viewport input
 - 21:20:15 · xo game eval · Exercise touch using viewport input
+- 21:22:34 · xo game eval · Exercise controller using viewport input
+- 21:24:51 · xo game eval · Exercise extra using viewport input
+- 21:25:33 · xo game eval · Exercise hero using viewport input
+- 21:25:46 · xo activate  · Keep the editor visible for repeat recording
+- 21:25:50 · xo game eval · Exercise repeat using viewport input
+- 21:28:08 · xo game eval · Exercise postcard using viewport input
+- 21:28:17 · xo game eval · Back up the isolated test scores for a clean first play
+- 21:28:18 · xo project stop · Stop tested build
+- 21:28:20 · xo scene open · Open the playable Main scene
+- 21:28:22 · xo project run · Confirm default launch from project
+- 21:28:37 · xo editor screenshot · Capture ready
+- 21:28:50 · xo project stop · Close stale Park preview
+- 21:28:51 · xo project setting · Set project entry by Main UID
+- 21:28:52 · xo project run · Check Run with the saved UID
+- 21:29:12 · xo project stop · Stop UID boot verification
+- 21:29:13 · xo scene close · Close Main for scene resource edits
+- 21:29:15 · xo eval --file · Use one shadow map and omit small shadow casters
+- 21:29:16 · xo project run · Run project with reduced shadow load
+- 21:29:24 · xo editor screenshot · Capture optimized
+- 21:29:31 · xo game eval · Exercise finalroute using viewport input
