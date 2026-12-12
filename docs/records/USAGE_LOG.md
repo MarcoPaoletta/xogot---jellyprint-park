@@ -66,3 +66,53 @@ Plan limits read automatically from Codex's own session log (account wide, so an
 | :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
 | session 01a2678a | 78,033 | 0 | 7,539,200 | 31,614 | 2,307 | 27.0 | 2026-12-11T23:57 | 2026-12-12T00:20 |
 | **All sessions** | 78,033 | 0 | 7,539,200 | 31,614 | 2,307 | | | |
+
+## Touch campaign
+Snapshot at 2026-12-12 00:22 UTC (21:22 -0300 local). Sessions counted from 2026-12-11T20:56.
+
+Plan limits read automatically from Codex's own session log (account wide, so an upper bound for this build): five hour window: 32.0% used, resets 2026-12-12 01:56 local; weekly window: 30.0% used, resets 2026-12-16 19:10 local; as Codex reported at 2026-12-12T00:22:31.187Z.
+
+| Session | Input (uncached) | Cache write | Cache read | Output (reasoning incl.) | Reasoning | Account used % (context) | First | Last |
+| :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
+| session 01a2678a | 85,203 | 0 | 8,980,864 | 36,244 | 2,808 | 32.0 | 2026-12-11T23:57 | 2026-12-12T00:22 |
+| **All sessions** | 85,203 | 0 | 8,980,864 | 36,244 | 2,808 | | | |
+
+## Controller campaign
+Snapshot at 2026-12-12 00:24 UTC (21:24 -0300 local). Sessions counted from 2026-12-11T20:56.
+
+Plan limits read automatically from Codex's own session log (account wide, so an upper bound for this build): five hour window: 35.0% used, resets 2026-12-12 01:56 local; weekly window: 31.0% used, resets 2026-12-16 19:10 local; as Codex reported at 2026-12-12T00:24:29.399Z.
+
+| Session | Input (uncached) | Cache write | Cache read | Output (reasoning incl.) | Reasoning | Account used % (context) | First | Last |
+| :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
+| session 01a2678a | 90,183 | 0 | 9,936,128 | 40,368 | 3,208 | 35.0 | 2026-12-11T23:57 | 2026-12-12T00:24 |
+| **All sessions** | 90,183 | 0 | 9,936,128 | 40,368 | 3,208 | | | |
+
+## Repeat recorded run
+Snapshot at 2026-12-12 00:28 UTC (21:28 -0300 local). Sessions counted from 2026-12-11T20:56.
+
+Plan limits read automatically from Codex's own session log (account wide, so an upper bound for this build): five hour window: 41.0% used, resets 2026-12-12 01:56 local; weekly window: 31.0% used, resets 2026-12-16 19:10 local; as Codex reported at 2026-12-12T00:27:37.386Z.
+
+| Session | Input (uncached) | Cache write | Cache read | Output (reasoning incl.) | Reasoning | Account used % (context) | First | Last |
+| :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
+| session 01a2678a | 99,012 | 0 | 11,850,624 | 42,811 | 3,677 | 41.0 | 2026-12-11T23:57 | 2026-12-12T00:27 |
+| **All sessions** | 99,012 | 0 | 11,850,624 | 42,811 | 3,677 | | | |
+
+## Final shadow pass and full campaign
+Snapshot at 2026-12-12 00:31 UTC (21:31 -0300 local). Sessions counted from 2026-12-11T20:56.
+
+Plan limits read automatically from Codex's own session log (account wide, so an upper bound for this build): five hour window: 47.0% used, resets 2026-12-12 01:56 local; weekly window: 32.0% used, resets 2026-12-16 19:10 local; as Codex reported at 2026-12-12T00:31:04.491Z.
+
+| Session | Input (uncached) | Cache write | Cache read | Output (reasoning incl.) | Reasoning | Account used % (context) | First | Last |
+| :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
+| session 01a2678a | 107,804 | 0 | 14,327,296 | 45,646 | 4,329 | 47.0 | 2026-12-11T23:57 | 2026-12-12T00:31 |
+| **All sessions** | 107,804 | 0 | 14,327,296 | 45,646 | 4,329 | | | |
+
+## end
+Snapshot at 2026-12-12 00:33 UTC (21:33 -0300 local). Sessions counted from 2026-12-11T20:56.
+
+Plan limits read automatically from Codex's own session log (account wide, so an upper bound for this build): five hour window: 52.0% used, resets 2026-12-12 01:56 local; weekly window: 33.0% used, resets 2026-12-16 19:10 local; as Codex reported at 2026-12-12T00:33:37.730Z.
+
+| Session | Input (uncached) | Cache write | Cache read | Output (reasoning incl.) | Reasoning | Account used % (context) | First | Last |
+| :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
+| session 01a2678a | 114,964 | 0 | 16,083,840 | 48,085 | 4,667 | 52.0 | 2026-12-11T23:57 | 2026-12-12T00:33 |
+| **All sessions** | 114,964 | 0 | 16,083,840 | 48,085 | 4,667 | | | |

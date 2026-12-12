@@ -81,3 +81,10 @@ All times are local to Buenos Aires. The bundle's xo doctor, list and editor sta
 - 21:29:16 · xo project run · Run project with reduced shadow load
 - 21:29:24 · xo editor screenshot · Capture optimized
 - 21:29:31 · xo game eval · Exercise finalroute using viewport input
+- 21:31:47 · xo game eval · Exercise postcard using viewport input
+- 21:31:57 · xo game eval · Back up the isolated test scores for a clean first play
+- 21:31:58 · xo project stop · Stop tested build
+- 21:32:00 · xo scene open · Open the playable Main scene
+- 21:32:02 · xo project run · Confirm default launch from project
+- 21:32:12 · xo editor screenshot · Capture ready
+- 21:32:27 · xo game eval · Exercise compare using viewport input
