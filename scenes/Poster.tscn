@@ -1,5 +1,11 @@
 [gd_scene format=4 uid="uid://cy1meqww0xp4j"]
 
+[ext_resource type="PackedScene" uid="uid://bnywjy4ensyaq" path="res://scenes/Sunny.tscn" id="1_kg5rm"]
+[ext_resource type="PackedScene" uid="uid://c4ymg52vmnj66" path="res://scenes/Minnow.tscn" id="2_f8xgo"]
+[ext_resource type="PackedScene" uid="uid://c2417mlnwgip1" path="res://scenes/Bloom.tscn" id="3_j5oyd"]
+[ext_resource type="PackedScene" uid="uid://db4vr5wap5txu" path="res://scenes/Shine.tscn" id="4_y2v3t"]
+[ext_resource type="PackedScene" uid="uid://bi8cs31kexhor" path="res://scenes/Whiskers.tscn" id="5_84q6y"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kfl86"]
 albedo_color = Color(0.76862746, 0.4509804, 0.25882354, 1)
 roughness = 0.56
@@ -581,3 +587,21 @@ mesh = SubResource("ArrayMesh_rnqot")
 material_override = SubResource("StandardMaterial3D_vhibn")
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_rnqot")
+
+[node name="Accents" type="Node3D" parent="." unique_id=817714527]
+transform = Transform3D(0.2075, 0, 0, 0, -9.070113e-09, -0.2075, 0, 0.2075, -9.070113e-09, 0, 1.55, 0.176)
+
+[node name="Sunny" type="Node3D" parent="Accents" unique_id=1442161993 instance=ExtResource("1_kg5rm")]
+visible = false
+
+[node name="Minnow" type="Node3D" parent="Accents" unique_id=1634600513 instance=ExtResource("2_f8xgo")]
+visible = false
+
+[node name="Bloom" type="Node3D" parent="Accents" unique_id=1336189928 instance=ExtResource("3_j5oyd")]
+visible = false
+
+[node name="Shine" type="Node3D" parent="Accents" unique_id=2096221469 instance=ExtResource("4_y2v3t")]
+visible = false
+
+[node name="Whiskers" type="Node3D" parent="Accents" unique_id=295231277 instance=ExtResource("5_84q6y")]
+visible = false

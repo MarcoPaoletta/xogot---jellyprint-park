@@ -1,5 +1,11 @@
 # Jellyprint Park verification
 
+## Version 2
+
+[Ink and preview checks](evidence/v2-checks.md) cover all five park starts and a partial Fox route. Player scores were preserved. The debugger reported zero warnings and errors. Timing data below belongs to Version 1.
+
+## Version 1
+
 Tests use the local Xogot editor and the embedded Godot 4.8 game at 1920 × 1080. [Input logs](evidence/checks.md) contain results from separate xo game eval sessions. [Replay instructions](../../tools/qa/README.md) describe the harness. All movement routes use viewport input events. They never set board progress or move the hero directly.
 
 |Test|Check and observed evidence|

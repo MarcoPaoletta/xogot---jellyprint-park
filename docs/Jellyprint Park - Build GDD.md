@@ -4,7 +4,7 @@ Turn a blank plaza into a giant postcard. The player is a jelly stamp. Each shor
 ## A turn
 Start at the middle of the nearest row. Read the easel and the miniature. Pick a fountain with a shortcut to spring out and back to the launch square. This takes one hop and gives five impressions. Pick a different primary immediately to mix a fresh five. R red + Y yellow makes O orange, Y + B blue makes G green, B + R makes P purple. Order is immaterial. A repeated primary refills it. After mixing or a floor hop the next dip starts a fresh recipe.
 
-One direction moves one unit without diagonals or wrap. A jump in place prints the current square. Reject out-of-bounds attempts for free. Wind up for 40 ms, follow a roughly 0.6 m arc, stretch at takeoff and spread on impact. A wet pluck and droplets mark contact. Spend one impression per loaded floor hop. Empty travel is safe. Dots are waxed background. Matched squares also seal so crossing them cannot undo progress. Wrong paint remains until overprinted. Small inset guides show desired ink. Count exactly matched picture cells. No lives or timer. Aim for 30–90 seconds per park.
+One direction moves one unit without diagonals or wrap. A jump in place prints the current square. Reject out-of-bounds attempts for free. Wind up for 40 ms, follow a roughly 0.6 m arc, stretch at takeoff and spread on impact. A wet pluck and droplets mark a new stamp. Spend one impression only when the tile changes color. Empty travel is safe. Dots are waxed background. Matched squares also seal so crossing them cannot undo progress. Wrong paint remains until overprinted. Small inset guides show desired ink. Count exactly matched picture cells. No lives or timer. Aim for 30–90 seconds per park.
 
 ## Postcards
 Rows from far to near, left to right. Three and two stars at or below the listed hops, one for finishing. Save best stars locally and reveal the corresponding piece permanently.
@@ -84,3 +84,7 @@ Done requires all tests and visual gates, documented evidence, timing and licens
 The smallest verified reference routes used 29, 46, 50, 79 and 119 hops. The Heart and Fox budgets above incorporate this test. The early 75 and 110 goals were too tight for these routes. The sun has a single yellow fill with decorative rays. Decorative accents emerge after 55% completion, subject to their underlying tile being complete. Blank cells always stay cream. Two miniature rides preview the first prizes. The crane moves over 2.1 seconds, then holds until 3.95 seconds. The mounted scenes avoid loading new parks during that transition.
 
 Out of scope are procedural levels, a level editor, monetization, online scores and publication. Three missing packs are covered by [native scene substitutes](ASSETS.md).
+
+## Version 2
+
+Dry jelly and the empty ink indicator are white. Each stamp fades the body toward white over 150 ms while the actual paint remains fully saturated. Walking on sealed or background tiles and stamping the same ink twice cost hops only. A correction uses one impression. Show every mix used by the picture, stacked at lower right. Use the same picture accents for the board and both previews. Omit the fox whiskers. Ping-pong the opening 1.35 seconds of each spectator clip to keep the crowd behind the hedge.

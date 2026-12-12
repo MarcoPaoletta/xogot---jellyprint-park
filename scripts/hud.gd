@@ -74,15 +74,15 @@ func _draw():
 	var hint="Arrows or swipe to hop   ·   Space or tap to stamp   ·   M for sound"
 	if g.mode=="results":hint="Three stars in %d hops   ·   Two stars in %d hops"%g.LIMITS[g.level]
 	if g.mode=="settings":hint="Mix two dips in a row     R + Y = Orange     Y + B = Green     B + R = Purple"
-	if g.mode=="pause":hint="Five hops per dip   ·   Follow the dots   ·   Finished tiles stay sealed"
+	if g.mode=="pause":hint="Five stamps per dip   ·   Follow the dots   ·   Finished tiles stay sealed"
 	pill(Rect2(376,951,1168,71),PAPER)
 	label(hint,960,986,30)
 
 func play_hud():
 	var c=Color(g.PALETTE[g.ink])
 	pill(Rect2(49,52,414,98),LILAC,6)
-	orb(Vector2(106,101),56,c if g.ink else CYAN)
-	for i in 5:orb(Vector2(205+i*53,101),21,c if i<g.left else PAPER)
+	orb(Vector2(106,101),56,g.ink_tint())
+	for i in g.CAPACITY:orb(Vector2(205+i*53,101),21,c if i<g.left else PAPER)
 	pill(Rect2(59,159,292,50),PAPER)
 	label("%d hops   ·   %d / %d"%[g.hops,g.done,g.total],205,184,26)
 	orb(Vector2(960,76),39,LILAC)
@@ -98,13 +98,7 @@ func play_hud():
 		var corner=p-Vector2.ONE*80+Vector2(i%g.n,i/g.n)*w
 		draw_rect(Rect2(corner,Vector2.ONE*(w+.35)),Color(g.PALETTE[g.target[i]]))
 		if i==g.cell.y*g.n+g.cell.x:draw_rect(Rect2(corner+Vector2.ONE*2,Vector2.ONE*(w-4)),INK,false,2)
-	if g.level in [0,1,2,4]:
-		var face=p+[Vector2(0,0),Vector2(45,-3),Vector2(0,-22),Vector2.ZERO,Vector2(0,8)][g.level]
-		var gap=[21,0,9,0,40][g.level]
-		for d in [-1,1]:
-			draw_circle(face+Vector2(gap*d,-5),6,INK,true,-1,true)
-			draw_circle(face+Vector2(gap*d-2,-7),2,Color.WHITE,true,-1,true)
-		if g.level==0:draw_arc(face+Vector2.DOWN*4,11,.2,PI-.2,20,INK,5,true)
+	draw_accents(p)
 	pill(Rect2(703,909,514,152),LILAC,7)
 	for i in 3:
 		var center=Vector2(790+170*i,986)
@@ -113,11 +107,30 @@ func play_hud():
 	var msg=g.tip if g.tip_time>0 else ("Choose paint   1 / 2 / 3" if not g.left else g.INKS[g.ink]+"   ·   "+str(g.left)+" left")
 	pill(Rect2(81,948,465,68),PAPER)
 	label(msg,313,982,30)
-	if g.level>=2:
-		pill(Rect2(1374,948,465,68),PAPER)
-		var recipe=[[1,2,4],[1,3,6],[1,2,4]][g.level-2]
-		if g.level==2 and g.cell.y>=5:recipe=[2,3,5]
-		if g.level==4 and g.cell.y>=2:recipe=[1,3,6]
-		for i in 3:orb(Vector2(1456+i*150,982),22,Color(g.PALETTE[recipe[i]]))
-		label("+",1531,982,32)
-		label("=",1681,982,32)
+	var y=982
+	for recipe in [[1,3,6],[2,3,5],[1,2,4]]:
+		if not g.target.has(recipe[2]):continue
+		pill(Rect2(1374,y-34,465,68),PAPER)
+		for i in 3:orb(Vector2(1456+i*150,y),22,Color(g.PALETTE[recipe[i]]))
+		label("+",1531,y,32)
+		label("=",1681,y,32)
+		y-=88
+
+func draw_accents(center: Vector2):
+	# Project the same artwork used on the easel, even before the mural is filled.
+	for part in g.detail.get_children():
+		var color=part.material_override.albedo_color
+		var pos=center+Vector2(part.position.x,part.position.z)*20
+		var bounds=part.get_aabb()
+		if part.mesh is SphereMesh:
+			draw_set_transform(pos,0,Vector2(part.scale.x,part.scale.z))
+			draw_circle(Vector2.ZERO,10,color,true,-1,true)
+			draw_set_transform(Vector2.ZERO)
+		else:
+			var points=PackedVector2Array()
+			for i in 8:
+				var v=part.transform*bounds.get_endpoint(i)
+				points.append(center+Vector2(v.x,v.z)*20)
+			var hull=Geometry2D.convex_hull(points)
+			hull.resize(hull.size()-1)
+			draw_colored_polygon(hull,color)

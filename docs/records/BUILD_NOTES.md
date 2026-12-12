@@ -88,3 +88,13 @@ All times are local to Buenos Aires. The bundle's xo doctor, list and editor sta
 - 21:32:02 · xo project run · Confirm default launch from project
 - 21:32:12 · xo editor screenshot · Capture ready
 - 21:32:27 · xo game eval · Exercise compare using viewport input
+- 22:37:40 · xo scene close · Close saved Fox for Version 2
+- 22:37:42 · xo scene close · Close saved Main for Version 2
+- 22:37:44 · xo eval --file · Remove fox bars, set white jelly and mount mural details on easel
+- 22:38:15 · xo eval --file · Apply ink conservation, fading, full previews, recipes and idle loops
+- 22:38:16 · xo project run · Launch Version 2
+- 22:38:46 · xo game eval · Exercise v2check using viewport input
+- 22:39:37 · xo game eval · Retest free traversal, all mixes and controls
+- 22:39:59 · xo game eval · Validate Version 2 input regression suite
+- 22:40:27 · xo scene open · Restore saved Main editor tab
+- 22:40:30 · xo scene open · Restore Fox tab after Version 2 checks

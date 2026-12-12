@@ -70,7 +70,10 @@ var wells = []
 var target = []
 var painted = []
 var paints = []
-var skins = []
+const IDLE_END = 1.35
+const CAPACITY = 5
+var skin: StandardMaterial3D
+var fade: Tween
 var best = [0,0,0,0,0]
 var total = 0
 var done = 0
@@ -115,9 +118,7 @@ func _ready():
 		paint.albedo_color = Color(c)
 		paint.roughness = .37
 		paints.append(paint)
-		var skin = $Sun/Park/Jelly/Body.material_override.duplicate()
-		skin.albedo_color = Color("24bbff") if skins.is_empty() else Color(c)
-		skins.append(skin)
+	skin = $Sun/Park/Jelly/Body.material_override.duplicate()
 	for i in 5:
 		setup(i)
 	setup(0)
@@ -143,6 +144,11 @@ func setup(index):
 	$Afternoon.environment.ambient_light_color=Color(["fff5ff","dffaff","fff4dc","ffe3ff","ffeede"][level])
 	grid=scene.get_node("Grid")
 	hero=park.get_node("Jelly")
+	for part in hero.get_children():
+		if part.name=="Body" or part.name.begins_with("Foot") or part.name.begins_with("Flipper"):
+			part.material_override=skin
+	for art in park.get_node("Poster/Accents").get_children():
+		art.visible=art.scene_file_path==detail.scene_file_path
 	wells=[park.get_node("Red"),park.get_node("Yellow"),park.get_node("Blue")]
 	for i in 3:
 		for part in wells[i].get_children():
@@ -156,6 +162,7 @@ func setup(index):
 		pet.rotation.x=-.28
 		var player=pet.get_node("AnimationPlayer")
 		player.play("clip")
+		player.pause()
 		player.seek(pet.get_index()*.18,true)
 	n=6+level
 	target.clear()
@@ -196,16 +203,23 @@ func setup(index):
 		tile.get_node("Guide").material_override=paints[goal]
 		tile.get_node("Guide").visible=goal!=0 and guides
 		tile.position.y=0
-	color_hero()
+	color_hero(true)
 	menu("play")
 
 func point(c):
 	return Vector3((c.x+.5)*8/n-4,0,(c.y+.5)*8/n-4)
 
-func color_hero():
-	for part in hero.get_children():
-		if part.name=="Body" or part.name.begins_with("Foot") or part.name.begins_with("Flipper"):
-			part.material_override=skins[ink]
+func ink_tint() -> Color:
+	# Keep a recognizable trace of the hue on the last stamp.
+	return Color.WHITE.lerp(Color(PALETTE[ink]),pow(float(left)/CAPACITY,.75))
+
+func color_hero(immediate=false):
+	if fade:fade.kill()
+	if immediate:
+		skin.albedo_color=ink_tint()
+	else:
+		fade=create_tween()
+		fade.tween_property(skin,"albedo_color",ink_tint(),.15).set_trans(Tween.TRANS_SINE)
 
 func note(message):
 	tip=message
@@ -231,25 +245,26 @@ func stamp():
 		note("Pick a fountain")
 		return
 	var goal=target[idx]
-	if goal and painted[idx]!=goal:
-		painted[idx]=ink
-		var tile=grid.get_child(idx)
-		tile.get_node("Porcelain").material_override=paints[ink]
-		tile.get_node("Guide").visible=goal!=ink
-		if goal==ink:
-			done+=1
-			if float(done)/total>=.55:
-				detail.visible=true
-				for accent in detail.get_children():
-					var col=clampi(floori((accent.position.x+4)*n/8),0,n-1)
-					var row=clampi(floori((accent.position.z+4)*n/8),0,n-1)
-					accent.visible=painted[row*n+col]==target[row*n+col]
-		else:note("Try "+INKS[goal].to_lower()+" here")
+	if not goal or painted[idx]==goal or painted[idx]==ink:
+		return
+	painted[idx]=ink
+	var tile=grid.get_child(idx)
+	tile.get_node("Porcelain").material_override=paints[ink]
+	tile.get_node("Guide").visible=goal!=ink
+	if goal==ink:
+		done+=1
+		if float(done)/total>=.55:
+			detail.visible=true
+			for accent in detail.get_children():
+				var col=clampi(floori((accent.position.x+4)*n/8),0,n-1)
+				var row=clampi(floori((accent.position.z+4)*n/8),0,n-1)
+				accent.visible=painted[row*n+col]==target[row*n+col]
+	else:note("Try "+INKS[goal].to_lower()+" here")
 	left-=1
 	burst(hero.position,ink)
 	if left==0:
 		ink=0
-		color_hero()
+	color_hero()
 	if done==total:finish()
 
 func burst(where,c):
@@ -288,7 +303,7 @@ func animate_hop(dt):
 			ink={3:4, 4:6, 5:5}[previous+dip]
 			previous=0
 		else:previous=dip
-		left=5
+		left=CAPACITY
 		color_hero()
 		burst(destination,ink)
 		note(INKS[ink]+"  ·  5 drops")
@@ -338,11 +353,13 @@ func _process(dt):
 	hero.rotation.y=lerpf(hero.rotation.y,0,dt*4)
 	for pet in park.get_node("Crowd").get_children():
 		var phase=elapsed*4+pet.get_index()*1.37
-		pet.position.y=.17+(.56*absf(sin(phase*1.6)) if reveal>0 else .055*sin(phase))
-		pet.rotation.z=sin(phase)*.07
+		pet.position.y=.17+(.56*absf(sin(phase*1.6)) if reveal>0 else 0.0)
+		pet.rotation.z=sin(phase)*.07 if reveal>0 else 0.0
 		pet.rotation.x=-.28-.68*smoothstep(.1,2.1,reveal)
 		var player=pet.get_node("AnimationPlayer")
-		if not player.is_playing():player.play("clip")
+		# The imported clip starts traveling at 1.4 seconds.
+		var cycle=elapsed*.82+pet.get_index()*.39
+		player.seek(pingpong(cycle,IDLE_END),true)
 	if best[4]:park.get_node("Carousel").rotation.y=elapsed*.71
 	if best[2]:park.get_node("Seesaw").rotation.z=.15*sin(elapsed*2.5)
 	for well in wells:
