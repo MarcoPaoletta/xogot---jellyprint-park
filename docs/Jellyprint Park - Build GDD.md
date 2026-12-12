@@ -78,3 +78,9 @@ Save separate scenes for Jelly, Tile, grids, Fountain, Poster, Crowd, each ride,
 3. Capture and polish. T11 three full campaigns including keyboard and emulated touch, inspect images against concept and review errors. T12 captured frame distribution and load audit.
 
 Done requires all tests and visual gates, documented evidence, timing and licensing, clean committed source pushed to main. Marco handles publication.
+
+## Playtest revisions
+
+The smallest verified reference routes used 29, 46, 50, 79 and 119 hops. The Heart and Fox budgets above incorporate this test. The early 75 and 110 goals were too tight for these routes. The sun has a single yellow fill with decorative rays. Decorative accents emerge after 55% completion, subject to their underlying tile being complete. Blank cells always stay cream. Two miniature rides preview the first prizes. The crane moves over 2.1 seconds, then holds until 3.95 seconds. The mounted scenes avoid loading new parks during that transition.
+
+Out of scope are procedural levels, a level editor, monetization, online scores and publication. Three missing packs are covered by [native scene substitutes](ASSETS.md).
