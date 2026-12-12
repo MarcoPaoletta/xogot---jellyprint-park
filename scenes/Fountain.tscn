@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://2g7uvtywp685"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_30nor"]
+albedo_color = Color(1, 0.9647059, 0.93333334, 1)
+roughness = 0.56
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_r3gf4"]
+height = 1.0
+radial_segments = 32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_necka"]
+albedo_color = Color(0.10980392, 0.76862746, 0.72156864, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5p7t4"]
+albedo_color = Color(1, 0.94509804, 0.8352941, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ourpv"]
+albedo_color = Color(1, 0.98039216, 0.94509804, 1)
+roughness = 0.56
+
+[sub_resource type="SphereMesh" id="SphereMesh_expv1"]
+radial_segments = 24
+rings = 12
+
+[node name="Fountain" type="Node3D" unique_id=1812294751]
+
+[node name="Basin" type="MeshInstance3D" parent="." unique_id=1849004273]
+transform = Transform3D(1.04, 0, 0, 0, 0.39, 0, 0, 0, 1.04, -0.38, 0.2, 0)
+material_override = SubResource("StandardMaterial3D_30nor")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Paint" type="MeshInstance3D" parent="." unique_id=756821007]
+transform = Transform3D(0.826, 0, 0, 0, 0.04, 0, 0, 0, 0.826, -0.38, 0.405, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Basin2" type="MeshInstance3D" parent="." unique_id=1513623719]
+transform = Transform3D(1.04, 0, 0, 0, 0.39, 0, 0, 0, 1.04, 0.38, 0.2, 0)
+material_override = SubResource("StandardMaterial3D_30nor")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Paint2" type="MeshInstance3D" parent="." unique_id=1522156429]
+transform = Transform3D(0.826, 0, 0, 0, 0.04, 0, 0, 0, 0.826, 0.38, 0.405, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Basin3" type="MeshInstance3D" parent="." unique_id=1754947126]
+transform = Transform3D(1.04, 0, 0, 0, 0.39, 0, 0, 0, 1.04, 0, 0.2, -0.38)
+material_override = SubResource("StandardMaterial3D_30nor")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Paint3" type="MeshInstance3D" parent="." unique_id=1972737904]
+transform = Transform3D(0.826, 0, 0, 0, 0.04, 0, 0, 0, 0.826, 0, 0.405, -0.38)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Basin4" type="MeshInstance3D" parent="." unique_id=1262317327]
+transform = Transform3D(1.04, 0, 0, 0, 0.39, 0, 0, 0, 1.04, 0, 0.2, 0.38)
+material_override = SubResource("StandardMaterial3D_30nor")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Paint4" type="MeshInstance3D" parent="." unique_id=1917750422]
+transform = Transform3D(0.826, 0, 0, 0, 0.04, 0, 0, 0, 0.826, 0, 0.405, 0.38)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Stem" type="MeshInstance3D" parent="." unique_id=977948885]
+transform = Transform3D(0.29, 0, 0, 0, 0.58, 0, 0, 0, 0.29, 0, 0.66, 0)
+material_override = SubResource("StandardMaterial3D_5p7t4")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Bowl" type="MeshInstance3D" parent="." unique_id=1890825796]
+transform = Transform3D(0.92, 0, 0, 0, 0.38, 0, 0, 0, 0.92, 0, 0.92, 0)
+material_override = SubResource("StandardMaterial3D_ourpv")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Rim" type="MeshInstance3D" parent="." unique_id=22185230]
+transform = Transform3D(0.85, 0, 0, 0, 0.14, 0, 0, 0, 0.85, 0, 1.035, 0)
+material_override = SubResource("StandardMaterial3D_5p7t4")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Pool" type="MeshInstance3D" parent="." unique_id=624244635]
+transform = Transform3D(0.69, 0, 0, 0, 0.04, 0, 0, 0, 0.69, 0, 1.11, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Bubble" type="MeshInstance3D" parent="." unique_id=1562670346]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0.12, 1.2, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Bubble2" type="MeshInstance3D" parent="." unique_id=1838350145]
+transform = Transform3D(0.125, 0, 0, 0, 0.125, 0, 0, 0, 0.125, -0.04993762, 1.32, 0.10911569)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Bubble3" type="MeshInstance3D" parent="." unique_id=609670840]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -0.07843723, 1.44, -0.0908163)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")

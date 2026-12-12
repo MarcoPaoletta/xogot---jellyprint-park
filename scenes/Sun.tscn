@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://brrtpbnj5bg71"]
+
+[ext_resource type="PackedScene" uid="uid://dndbc7jtdu6tr" path="res://scenes/Park.tscn" id="1_s0bcd"]
+[ext_resource type="PackedScene" uid="uid://c4eyoaep3x114" path="res://scenes/Grid6.tscn" id="2_8xvgk"]
+
+[node name="Sun" type="Node3D" unique_id=1090642546]
+
+[node name="Park" type="Node3D" parent="." unique_id=344549029 instance=ExtResource("1_s0bcd")]
+
+[node name="Grid" type="Node3D" parent="." unique_id=2139910475 instance=ExtResource("2_8xvgk")]
+transform = Transform3D(1.3333334, 0, 0, 0, 1.3333334, 0, 0, 0, 1.3333334, 0, 0, 0)

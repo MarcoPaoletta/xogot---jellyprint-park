@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://lva2lmprmhfk"]
+
+[ext_resource type="Script" uid="uid://hkc65lw0vg1x" path="res://scripts/hud.gd" id="1_qpvh6"]
+
+[sub_resource type="SystemFont" id="SystemFont_qpvh6"]
+font_names = PackedStringArray("Arial Rounded MT Bold", "Chalkboard SE", "Avenir Next", "sans-serif")
+font_weight = 800
+
+[sub_resource type="Theme" id="Theme_fls4u"]
+default_font = SubResource("SystemFont_qpvh6")
+
+[node name="HUD" type="Control" unique_id=396582681]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme = SubResource("Theme_fls4u")
+script = ExtResource("1_qpvh6")

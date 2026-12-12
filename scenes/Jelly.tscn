@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://d4iajjyeb1oy3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4dh3y"]
+albedo_color = Color(0.12941177, 0.7411765, 0.9843137, 1)
+roughness = 0.18
+rim_enabled = true
+rim = 0.6
+rim_tint = 0.36
+
+[sub_resource type="SphereMesh" id="SphereMesh_expv1"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j67b6"]
+albedo_color = Color(1, 0.99607843, 0.98039216, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ld0la"]
+albedo_color = Color(0.21960784, 0.14117648, 0.25490198, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bsftj"]
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gdb5w"]
+albedo_color = Color(1, 0.50980395, 0.627451, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xp82x"]
+albedo_color = Color(1, 0.31764707, 0.48235294, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v0juk"]
+albedo_color = Color(0.8901961, 0.9882353, 1, 1)
+roughness = 0.56
+
+[node name="Jelly" type="Node3D" unique_id=2007530270]
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=800591026]
+transform = Transform3D(0.94, 0, 0, 0, 0.94, 0, 0, 0, 0.87, 0, 0.47, 0)
+material_override = SubResource("StandardMaterial3D_4dh3y")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Foot" type="MeshInstance3D" parent="." unique_id=710621161]
+transform = Transform3D(0.39, 0, 0, 0, 0.28, 0, 0, 0, 0.44, -0.27, 0.12, 0.12)
+material_override = SubResource("StandardMaterial3D_4dh3y")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Flipper" type="MeshInstance3D" parent="." unique_id=1130276004]
+transform = Transform3D(0.27, 0, 0, 0, 0.27, 0, 0, 0, 0.26, -0.45, 0.35, 0)
+material_override = SubResource("StandardMaterial3D_4dh3y")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Eye" type="MeshInstance3D" parent="." unique_id=1761526431]
+transform = Transform3D(0.245, 0, 0, 0, 0.29, 0, 0, 0, 0.19, -0.178, 0.64, 0.345)
+material_override = SubResource("StandardMaterial3D_j67b6")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Pupil" type="MeshInstance3D" parent="." unique_id=156279818]
+transform = Transform3D(0.146, 0, 0, 0, 0.192, 0, 0, 0, 0.11, -0.16, 0.68, 0.412)
+material_override = SubResource("StandardMaterial3D_ld0la")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Spark" type="MeshInstance3D" parent="." unique_id=2108196426]
+transform = Transform3D(0.052, 0, 0, 0, 0.052, 0, 0, 0, 0.052, -0.184, 0.73, 0.454)
+material_override = SubResource("StandardMaterial3D_bsftj")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Blush" type="MeshInstance3D" parent="." unique_id=311204834]
+transform = Transform3D(0.121, 0, 0, 0, 0.065, 0, 0, 0, 0.054, -0.302, 0.498, 0.32)
+material_override = SubResource("StandardMaterial3D_gdb5w")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Foot2" type="MeshInstance3D" parent="." unique_id=1565439192]
+transform = Transform3D(0.39, 0, 0, 0, 0.28, 0, 0, 0, 0.44, 0.27, 0.12, 0.12)
+material_override = SubResource("StandardMaterial3D_4dh3y")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Flipper2" type="MeshInstance3D" parent="." unique_id=82360714]
+transform = Transform3D(0.27, 0, 0, 0, 0.27, 0, 0, 0, 0.26, 0.45, 0.35, 0)
+material_override = SubResource("StandardMaterial3D_4dh3y")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Eye2" type="MeshInstance3D" parent="." unique_id=1971383471]
+transform = Transform3D(0.245, 0, 0, 0, 0.29, 0, 0, 0, 0.19, 0.178, 0.64, 0.345)
+material_override = SubResource("StandardMaterial3D_j67b6")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Pupil2" type="MeshInstance3D" parent="." unique_id=1523257253]
+transform = Transform3D(0.146, 0, 0, 0, 0.192, 0, 0, 0, 0.11, 0.16, 0.68, 0.412)
+material_override = SubResource("StandardMaterial3D_ld0la")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Spark2" type="MeshInstance3D" parent="." unique_id=519984755]
+transform = Transform3D(0.052, 0, 0, 0, 0.052, 0, 0, 0, 0.052, 0.136, 0.73, 0.454)
+material_override = SubResource("StandardMaterial3D_bsftj")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Blush2" type="MeshInstance3D" parent="." unique_id=1149834455]
+transform = Transform3D(0.121, 0, 0, 0, 0.065, 0, 0, 0, 0.054, 0.302, 0.498, 0.32)
+material_override = SubResource("StandardMaterial3D_gdb5w")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Smile" type="MeshInstance3D" parent="." unique_id=1488680077]
+transform = Transform3D(0.184, 0, 0, 0, 0.14, 0, 0, 0, 0.04, 0, 0.475, 0.428)
+material_override = SubResource("StandardMaterial3D_ld0la")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Tongue" type="MeshInstance3D" parent="." unique_id=1692497963]
+transform = Transform3D(0.118, 0, 0, 0, 0.068, 0, 0, 0, 0.02, 0, 0.448, 0.448)
+material_override = SubResource("StandardMaterial3D_xp82x")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Gloss" type="MeshInstance3D" parent="." unique_id=1297172655]
+transform = Transform3D(0.15433711, -0.03186276, 0, 0.08034957, 0.061202645, 0, 0, 0, 0.12, -0.233, 0.836, 0.115)
+material_override = SubResource("StandardMaterial3D_v0juk")
+mesh = SubResource("SphereMesh_expv1")

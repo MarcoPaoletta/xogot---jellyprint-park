@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://bwecehostn3vg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wnpse"]
+albedo_color = Color(0.3019608, 0.27058825, 0.38431373, 1)
+roughness = 0.56
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_r3gf4"]
+height = 1.0
+radial_segments = 32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gosxj"]
+albedo_color = Color(0.39607844, 0.36078432, 0.46666667, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_63omg"]
+albedo_color = Color(1, 0.9607843, 0.68235296, 1)
+roughness = 0.56
+
+[sub_resource type="SphereMesh" id="SphereMesh_expv1"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mfwd6"]
+albedo_color = Color(0.34117648, 0.2784314, 0.3882353, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oxe2o"]
+albedo_color = Color(0.46666667, 0.40392157, 0.5058824, 1)
+roughness = 0.56
+
+[node name="Lamp" type="Node3D" unique_id=1149663628]
+
+[node name="Post" type="MeshInstance3D" parent="." unique_id=40705695]
+transform = Transform3D(0.105, 0, 0, 0, 2, 0, 0, 0, 0.105, 0, 1, 0)
+material_override = SubResource("StandardMaterial3D_wnpse")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Foot" type="MeshInstance3D" parent="." unique_id=85152868]
+transform = Transform3D(0.28, 0, 0, 0, 0.44, 0, 0, 0, 0.28, 0, 0.22, 0)
+material_override = SubResource("StandardMaterial3D_gosxj")
+mesh = SubResource("CylinderMesh_r3gf4")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=24983284]
+transform = Transform3D(0.46, 0, 0, 0, 0.61, 0, 0, 0, 0.46, 0, 2.14, 0)
+material_override = SubResource("StandardMaterial3D_63omg")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Cap" type="MeshInstance3D" parent="." unique_id=1223802922]
+transform = Transform3D(0.61, 0, 0, 0, 0.26, 0, 0, 0, 0.61, 0, 2.43, 0)
+material_override = SubResource("StandardMaterial3D_mfwd6")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Tip" type="MeshInstance3D" parent="." unique_id=477312424]
+transform = Transform3D(0.145, 0, 0, 0, 0.145, 0, 0, 0, 0.145, 0, 2.6, 0)
+material_override = SubResource("StandardMaterial3D_oxe2o")
+mesh = SubResource("SphereMesh_expv1")

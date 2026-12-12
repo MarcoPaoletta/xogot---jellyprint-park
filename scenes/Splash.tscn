@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://cnnehxbethfsw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_necka"]
+albedo_color = Color(0.10980392, 0.76862746, 0.72156864, 1)
+roughness = 0.56
+
+[sub_resource type="SphereMesh" id="SphereMesh_expv1"]
+radial_segments = 24
+rings = 12
+
+[node name="Splash" type="Node3D" unique_id=702886714]
+
+[node name="Drop" type="MeshInstance3D" parent="." unique_id=1619869082]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop2" type="MeshInstance3D" parent="." unique_id=742408265]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop3" type="MeshInstance3D" parent="." unique_id=222209031]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop4" type="MeshInstance3D" parent="." unique_id=834436678]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop5" type="MeshInstance3D" parent="." unique_id=1849211733]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop6" type="MeshInstance3D" parent="." unique_id=451463094]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop7" type="MeshInstance3D" parent="." unique_id=1962537780]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop8" type="MeshInstance3D" parent="." unique_id=908226383]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop9" type="MeshInstance3D" parent="." unique_id=1067695205]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop10" type="MeshInstance3D" parent="." unique_id=1616926309]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop11" type="MeshInstance3D" parent="." unique_id=419293155]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")
+
+[node name="Drop12" type="MeshInstance3D" parent="." unique_id=1169114926]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_necka")
+mesh = SubResource("SphereMesh_expv1")

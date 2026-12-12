@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://c4eyoaep3x114"]
+
+[ext_resource type="PackedScene" uid="uid://bbury8w252032" path="res://scenes/Tile.tscn" id="1_o5qpi"]
+
+[node name="Grid6" type="Node3D" unique_id=2139910475]
+
+[node name="T0_0" type="Node3D" parent="." unique_id=1774658136 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -2.5)
+
+[node name="T1_0" type="Node3D" parent="." unique_id=1881465071 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -2.5)
+
+[node name="T2_0" type="Node3D" parent="." unique_id=1556806238 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -2.5)
+
+[node name="T3_0" type="Node3D" parent="." unique_id=1860513530 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -2.5)
+
+[node name="T4_0" type="Node3D" parent="." unique_id=1618632402 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -2.5)
+
+[node name="T5_0" type="Node3D" parent="." unique_id=2130055704 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, -2.5)
+
+[node name="T0_1" type="Node3D" parent="." unique_id=1777054125 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -1.5)
+
+[node name="T1_1" type="Node3D" parent="." unique_id=1434495220 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -1.5)
+
+[node name="T2_1" type="Node3D" parent="." unique_id=477711511 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -1.5)
+
+[node name="T3_1" type="Node3D" parent="." unique_id=1843753100 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -1.5)
+
+[node name="T4_1" type="Node3D" parent="." unique_id=1724131187 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -1.5)
+
+[node name="T5_1" type="Node3D" parent="." unique_id=728381856 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, -1.5)
+
+[node name="T0_2" type="Node3D" parent="." unique_id=1006634398 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -0.5)
+
+[node name="T1_2" type="Node3D" parent="." unique_id=1134724168 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -0.5)
+
+[node name="T2_2" type="Node3D" parent="." unique_id=14477986 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -0.5)
+
+[node name="T3_2" type="Node3D" parent="." unique_id=1947852378 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -0.5)
+
+[node name="T4_2" type="Node3D" parent="." unique_id=51340444 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -0.5)
+
+[node name="T5_2" type="Node3D" parent="." unique_id=1290288646 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, -0.5)
+
+[node name="T0_3" type="Node3D" parent="." unique_id=1921547557 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 0.5)
+
+[node name="T1_3" type="Node3D" parent="." unique_id=1035935395 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 0.5)
+
+[node name="T2_3" type="Node3D" parent="." unique_id=1087665540 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0.5)
+
+[node name="T3_3" type="Node3D" parent="." unique_id=1158817172 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0.5)
+
+[node name="T4_3" type="Node3D" parent="." unique_id=1148593679 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 0.5)
+
+[node name="T5_3" type="Node3D" parent="." unique_id=175581802 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 0.5)
+
+[node name="T0_4" type="Node3D" parent="." unique_id=1712408770 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 1.5)
+
+[node name="T1_4" type="Node3D" parent="." unique_id=180781125 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 1.5)
+
+[node name="T2_4" type="Node3D" parent="." unique_id=1122022815 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 1.5)
+
+[node name="T3_4" type="Node3D" parent="." unique_id=1153815360 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 1.5)
+
+[node name="T4_4" type="Node3D" parent="." unique_id=1323234010 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 1.5)
+
+[node name="T5_4" type="Node3D" parent="." unique_id=1691051752 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 1.5)
+
+[node name="T0_5" type="Node3D" parent="." unique_id=2101736 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 2.5)
+
+[node name="T1_5" type="Node3D" parent="." unique_id=2039607669 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 2.5)
+
+[node name="T2_5" type="Node3D" parent="." unique_id=594708064 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 2.5)
+
+[node name="T3_5" type="Node3D" parent="." unique_id=1527882103 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 2.5)
+
+[node name="T4_5" type="Node3D" parent="." unique_id=2046655057 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 2.5)
+
+[node name="T5_5" type="Node3D" parent="." unique_id=986354142 instance=ExtResource("1_o5qpi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 2.5)

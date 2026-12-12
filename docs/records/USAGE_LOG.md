@@ -36,3 +36,13 @@ Plan limits read automatically from Codex's own session log (account wide, so an
 | :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
 | session 01a2678a | 30,083 | 0 | 450,816 | 2,023 | 92 | 3.0 | 2026-12-11T23:57 | 2026-12-12T00:01 |
 | **All sessions** | 30,083 | 0 | 450,816 | 2,023 | 92 | | | |
+
+## playable
+Snapshot at 2026-12-12 00:11 UTC (21:11 -0300 local). Sessions counted from 2026-12-11T20:56.
+
+Plan limits read automatically from Codex's own session log (account wide, so an upper bound for this build): five hour window: 12.0% used, resets 2026-12-12 01:56 local; weekly window: 27.0% used, resets 2026-12-16 19:10 local; as Codex reported at 2026-12-12T00:11:29.957Z.
+
+| Session | Input (uncached) | Cache write | Cache read | Output (reasoning incl.) | Reasoning | Account used % (context) | First | Last |
+| :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
+| session 01a2678a | 46,420 | 0 | 2,285,312 | 17,808 | 487 | 12.0 | 2026-12-11T23:57 | 2026-12-12T00:11 |
+| **All sessions** | 46,420 | 0 | 2,285,312 | 17,808 | 487 | | | |

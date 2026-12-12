@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://ikwoxlktf5ve"]
+
+[ext_resource type="PackedScene" uid="uid://dndbc7jtdu6tr" path="res://scenes/Park.tscn" id="1_1cpwx"]
+[ext_resource type="PackedScene" uid="uid://d02rj33cp56r7" path="res://scenes/Grid9.tscn" id="2_mvrql"]
+
+[node name="Heart" type="Node3D" unique_id=1885080466]
+
+[node name="Park" type="Node3D" parent="." unique_id=344549029 instance=ExtResource("1_1cpwx")]
+
+[node name="Grid" type="Node3D" parent="." unique_id=987498071 instance=ExtResource("2_mvrql")]
+transform = Transform3D(0.8888889, 0, 0, 0, 0.8888889, 0, 0, 0, 0.8888889, 0, 0, 0)

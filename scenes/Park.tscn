@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dndbc7jtdu6tr"]
+
+[ext_resource type="PackedScene" uid="uid://cauioqwm3q881" path="res://scenes/Garden.tscn" id="1_pnsb0"]
+[ext_resource type="PackedScene" uid="uid://d4iajjyeb1oy3" path="res://scenes/Jelly.tscn" id="2_dlvp5"]
+[ext_resource type="PackedScene" uid="uid://cnnehxbethfsw" path="res://scenes/Splash.tscn" id="3_6lljw"]
+[ext_resource type="PackedScene" uid="uid://bgp542oj6kl03" path="res://scenes/Crowd.tscn" id="4_itx2v"]
+[ext_resource type="PackedScene" uid="uid://cy1meqww0xp4j" path="res://scenes/Poster.tscn" id="5_otjx0"]
+[ext_resource type="PackedScene" uid="uid://2g7uvtywp685" path="res://scenes/Fountain.tscn" id="6_mst2c"]
+[ext_resource type="PackedScene" uid="uid://bje8ubwqll5vd" path="res://scenes/Swings.tscn" id="7_msenw"]
+[ext_resource type="PackedScene" uid="uid://chfp8qljukg1h" path="res://scenes/Slide.tscn" id="8_mmaiq"]
+[ext_resource type="PackedScene" uid="uid://d31w5lskko46d" path="res://scenes/Seesaw.tscn" id="9_7xbgd"]
+[ext_resource type="PackedScene" uid="uid://cc73bejktym2r" path="res://scenes/Ladder.tscn" id="10_rvf0v"]
+[ext_resource type="PackedScene" uid="uid://fp6hss3fqmu5" path="res://scenes/Carousel.tscn" id="11_eta0s"]
+
+[node name="Park" type="Node3D" unique_id=344549029]
+
+[node name="Garden" type="Node3D" parent="." unique_id=510234370 instance=ExtResource("1_pnsb0")]
+
+[node name="Jelly" type="Node3D" parent="." unique_id=2007530270 instance=ExtResource("2_dlvp5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.2)
+
+[node name="Splash" type="Node3D" parent="." unique_id=702886714 instance=ExtResource("3_6lljw")]
+
+[node name="Crowd" type="Node3D" parent="." unique_id=1191290718 instance=ExtResource("4_itx2v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -5.52)
+
+[node name="Poster" type="Node3D" parent="." unique_id=273227170 instance=ExtResource("5_otjx0")]
+transform = Transform3D(1.1222466, 0, 0.36464006, 0, 1.18, 0, -0.36464006, 0, 1.1222466, -5.45, -0.2, -2.6)
+
+[node name="Red" type="Node3D" parent="." unique_id=1812294751 instance=ExtResource("6_mst2c")]
+transform = Transform3D(1.12, 0, 0, 0, 1.12, 0, 0, 0, 1.12, -5.34, -0.21, 0.63)
+
+[node name="Yellow" type="Node3D" parent="." unique_id=1830910566 instance=ExtResource("6_mst2c")]
+transform = Transform3D(1.12, 0, 0, 0, 1.12, 0, 0, 0, 1.12, 5.32, -0.21, -2.31)
+
+[node name="Blue" type="Node3D" parent="." unique_id=2147164307 instance=ExtResource("6_mst2c")]
+transform = Transform3D(1.12, 0, 0, 0, 1.12, 0, 0, 0, 1.12, 5.39, -0.21, 1.18)
+
+[node name="Swings" type="Node3D" parent="." unique_id=2012669771 instance=ExtResource("7_msenw")]
+transform = Transform3D(1.1248697, 0, 0.23909844, 0, 1.15, 0, -0.23909844, 0, 1.1248697, -4.49, -0.24, -7.45)
+
+[node name="Slide" type="Node3D" parent="." unique_id=88465650 instance=ExtResource("8_mmaiq")]
+transform = Transform3D(0.9959292, 0, -0.575, 0, 1.15, 0, 0.575, 0, 0.9959292, 4.63, -0.24, -7.63)
+
+[node name="Seesaw" type="Node3D" parent="." unique_id=524736290 instance=ExtResource("9_7xbgd")]
+transform = Transform3D(0.73, 0, 0, 0, 0.73, 0, 0, 0, 0.73, -3.32, -0.26, -6.12)
+
+[node name="Ladder" type="Node3D" parent="." unique_id=1733891226 instance=ExtResource("10_rvf0v")]
+transform = Transform3D(0.66645867, 0, -0.5592252, 0, 0.87, 0, 0.5592252, 0, 0.66645867, 6.84, -0.26, -6.49)
+
+[node name="Carousel" type="Node3D" parent="." unique_id=797825497 instance=ExtResource("11_eta0s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, -0.26, -9.24)
