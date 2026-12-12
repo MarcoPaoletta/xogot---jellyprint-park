@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://chmjluud3l8yy"]
+
+[ext_resource type="PackedScene" uid="uid://csuh5x4phjoun" path="res://scenes/Daisy.tscn" id="1_2neif"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2neif"]
+albedo_color = Color(0.3137255, 0.65882355, 0.3254902, 1)
+roughness = 0.56
+
+[sub_resource type="SphereMesh" id="SphereMesh_y4yub"]
+radial_segments = 14
+rings = 7
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lecah"]
+albedo_color = Color(0.40784314, 0.7137255, 0.23921569, 1)
+roughness = 0.56
+
+[node name="Bush" type="Node3D" unique_id=1075106815]
+
+[node name="Leaf" type="MeshInstance3D" parent="." unique_id=1103032386]
+transform = Transform3D(1, 0, 0, 0, 1.12, 0, 0, 0, 1, 0, 0.32, 0.41)
+material_override = SubResource("StandardMaterial3D_2neif")
+mesh = SubResource("SphereMesh_y4yub")
+
+[node name="Leaf2" type="MeshInstance3D" parent="." unique_id=938637041]
+transform = Transform3D(1, 0, 0, 0, 1.0004786, 0, 0, 0, 1, 0.38190493, 0.32, -0.1706202)
+material_override = SubResource("StandardMaterial3D_lecah")
+mesh = SubResource("SphereMesh_y4yub")
+
+[node name="Leaf3" type="MeshInstance3D" parent="." unique_id=1235628582]
+transform = Transform3D(1, 0, 0, 0, 0.75180185, 0, 0, 0, 1, -0.31785706, 0.32, -0.2679939)
+material_override = SubResource("StandardMaterial3D_2neif")
+mesh = SubResource("SphereMesh_y4yub")
+
+[node name="Leaf4" type="MeshInstance3D" parent="." unique_id=1215290252]
+transform = Transform3D(1, 0, 0, 0, 0.60260195, 0, 0, 0, 1, -0.11735451, 0.32, 0.3936698)
+material_override = SubResource("StandardMaterial3D_lecah")
+mesh = SubResource("SphereMesh_y4yub")
+
+[node name="Daisy" type="Node3D" parent="." unique_id=875051498 instance=ExtResource("1_2neif")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 0, 0.69, 0.21)

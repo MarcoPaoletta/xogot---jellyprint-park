@@ -36,7 +36,7 @@ func orb(p,r,c):
 
 func star(p,r,c):
 	var pts=PackedVector2Array()
-	for i in 10:pts.append(p+Vector2.UP.rotated(i*PI/5)*r*(1 if i%2==0 else .52))
+	for i in 10:pts.append(p+Vector2.UP.rotated(i*PI/5)*r*(1.0 if i%2==0 else .52))
 	draw_colored_polygon(pts,c)
 
 func button_box(i):
@@ -60,7 +60,7 @@ func _draw():
 		label(heading,960,193,91,INK,9)
 		for i in 3:star(Vector2(814+i*146,340),68,GOLD if i<g.stars else PAPER)
 		pill(Rect2(634,433,652,69),PAPER)
-		label("%d hops   ·   %s unlocked"%[g.hops,g.PRIZES[g.level]],960,468,34)
+		label("%d hops   ·   %s %s"%[g.hops,g.PRIZES[g.level],"unlocked" if g.fresh else "open"],960,468,34)
 	else:label(heading,960,181,88,INK,9)
 	var opts=g.options()
 	for i in opts.size():
@@ -72,6 +72,7 @@ func _draw():
 		if park:
 			for j in 3:star(Vector2(1054+j*46,rect.get_center().y),21,INK if j<g.best[i] else Color("dbccbf"))
 	var hint="Arrows or swipe to hop   ·   Space or tap to stamp   ·   M for sound"
+	if g.mode=="results":hint="Three stars in %d hops   ·   Two stars in %d hops"%g.LIMITS[g.level]
 	if g.mode=="settings":hint="Mix two dips in a row     R + Y = Orange     Y + B = Green     B + R = Purple"
 	if g.mode=="pause":hint="Five hops per dip   ·   Follow the dots   ·   Finished tiles stay sealed"
 	pill(Rect2(376,951,1168,71),PAPER)
@@ -82,8 +83,8 @@ func play_hud():
 	pill(Rect2(49,52,414,98),LILAC,6)
 	orb(Vector2(106,101),56,c if g.ink else CYAN)
 	for i in 5:orb(Vector2(205+i*53,101),21,c if i<g.left else PAPER)
-	pill(Rect2(64,173,328,55),PAPER)
-	label("%d hops   ·   %d / %d"%[g.hops,g.done,g.total],228,200,27)
+	pill(Rect2(59,159,292,50),PAPER)
+	label("%d hops   ·   %d / %d"%[g.hops,g.done,g.total],205,184,26)
 	orb(Vector2(960,76),39,LILAC)
 	for x in [946,965]:draw_rect(Rect2(x,61,10,30),INK)
 	var p=Vector2(1746,167)
@@ -97,6 +98,13 @@ func play_hud():
 		var corner=p-Vector2.ONE*80+Vector2(i%g.n,i/g.n)*w
 		draw_rect(Rect2(corner,Vector2.ONE*(w+.35)),Color(g.PALETTE[g.target[i]]))
 		if i==g.cell.y*g.n+g.cell.x:draw_rect(Rect2(corner+Vector2.ONE*2,Vector2.ONE*(w-4)),INK,false,2)
+	if g.level in [0,1,2,4]:
+		var face=p+[Vector2(0,0),Vector2(45,-3),Vector2(0,-22),Vector2.ZERO,Vector2(0,8)][g.level]
+		var gap=[21,0,9,0,40][g.level]
+		for d in [-1,1]:
+			draw_circle(face+Vector2(gap*d,-5),6,INK,true,-1,true)
+			draw_circle(face+Vector2(gap*d-2,-7),2,Color.WHITE,true,-1,true)
+		if g.level==0:draw_arc(face+Vector2.DOWN*4,11,.2,PI-.2,20,INK,5,true)
 	pill(Rect2(703,909,514,152),LILAC,7)
 	for i in 3:
 		var center=Vector2(790+170*i,986)

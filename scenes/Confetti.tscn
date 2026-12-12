@@ -1,0 +1,255 @@
+[gd_scene format=4 uid="uid://d0jsno8m82y3l"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kmedj"]
+albedo_color = Color(1, 0.20784314, 0.33333334, 1)
+roughness = 0.56
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_tc3jy"]
+_surfaces = [{
+"aabb": AABB(-0.05, -0.0125, -0.105, 0.1, 0.025, 0.21),
+"format": 34359742471,
+"index_count": 324,
+"index_data": PackedByteArray("AAABAAIAAQADAAIAAgADAAQAAwAFAAQABAAFAAYABQAHAAYAAQAIAAMACAAJAAMAAwAJAAUACQAKAAUABQAKAAcACgALAAcACAAMAAkADAANAAkACQANAAoADQAOAAoACgAOAAsADgAPAAsAEAARABIAEgARABMAEQAUABMAEwAUABUAFAAWABUAFQAWABcAEgATABgAGAATABkAEwAVABkAGQAVABoAFQAXABoAGgAXABsAGAAZABwAHAAZAB0AGQAaAB0AHQAaAB4AGgAbAB4AHgAbAB8AAAACACAAAgAhACAAIAAhACIAIQAjACIAIgAjABAAIwARABAAAgAEACEABAAkACEAIQAkACMAJAAlACMAIwAlABEAJQAUABEABAAGACQABgAmACQAJAAmACUAJgAnACUAJQAnABQAJwAWABQADAAoAA0ADQAoACkAKAAqACkAKQAqACsAKgAcACsAKwAcAB0ADQApAA4ADgApACwAKQArACwALAArAC0AKwAdAC0ALQAdAB4ADgAsAA8ADwAsAC4ALAAtAC4ALgAtAC8ALQAeAC8ALwAeAB8AAAAgAAEAIAAwAAEAAQAwAAgAMAAxAAgACAAxAAwAMQAoAAwAIAAiADAAIgAyADAAMAAyADEAMgAzADEAMQAzACgAMwAqACgAIgAQADIAEAASADIAMgASADMAEgAYADMAMwAYACoAGAAcACoABgAHACYAJgAHADQABwALADQANAALADUACwAPADUANQAPAC4AJgA0ACcAJwA0ADYANAA1ADYANgA1ADcANQAuADcANwAuAC8AJwA2ABYAFgA2ABcANgA3ABcAFwA3ABsANwAvABsAGwAvAB8A"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 56,
+"vertex_data": PackedByteArray("OuQ4vQJV+rvzFc296QA/vXASg7pLJNC96QA/vT6dFbztfL+9zcxMvXASg7rtfL+96QA/vT6dFbztfL89zcxMvXASg7rtfL89OuQ4vQJV+rvzFc096QA/vXASg7pLJNA96QA/vXASgzpLJNC9zcxMvXASgzrtfL+9zcxMvXASgzrtfL896QA/vXASgzpLJNA9OuQ4vQJV+jvzFc296QA/vT6dFTztfL+96QA/vT6dFTztfL89OuQ4vQJV+jvzFc09OuQ4PQJV+rvzFc296QA/PT6dFbztfL+96QA/PXASg7pLJNC9zcxMPXASg7rtfL+96QA/PT6dFbztfL89zcxMPXASg7rtfL89OuQ4PQJV+rvzFc096QA/PXASg7pLJNA96QA/PXASgzpLJNC9zcxMPXASgzrtfL+9zcxMPXASgzrtfL896QA/PXASgzpLJNA9OuQ4PQJV+jvzFc296QA/PT6dFTztfL+96QA/PT6dFTztfL89OuQ4PQJV+jvzFc09LbIdvT6dFbxLJNC9LbIdvc3MTLztfL+9LbIdPT6dFbxLJNC9LbIdPc3MTLztfL+9LbIdvc3MTLztfL89LbIdPc3MTLztfL89LbIdvT6dFbxLJNA9LbIdPT6dFbxLJNA9LbIdvT6dFTxLJNC9LbIdvc3MTDztfL+9LbIdPT6dFTxLJNC9LbIdPc3MTDztfL+9LbIdvc3MTDztfL89LbIdPc3MTDztfL89LbIdvT6dFTxLJNA9LbIdPT6dFTxLJNA9LbIdvXASg7o9Cte9LbIdvXASgzo9Cte9LbIdPXASg7o9Cte9LbIdPXASgzo9Cte9LbIdvXASg7o9Ctc9LbIdvXASgzo9Ctc9LbIdPXASg7o9Ctc9LbIdPXASgzo9Ctc9qiqqKv8//78AAP+/VFWpqv8//z9VVVTVAAD/f/9//7//P/8/VVVU1QAA/3//f/+/VFVVVdq2tq3/P/9/qqqpqgAA/79UVamqAAD/f/9//78AAP9//3//v/8//3+qqqmqqipU1f8//5//P/+/VVWqqv8//79VVaqqVFWpqv9//59U1aoq/3//n/+//z9VVaqq////v6qqqar///9//3//v/+//z9VVaqq////f/9//7+qqlVV/z//n/+//39UVamq////v6qqqar///9//3//v////3//f/+//7//f1RVqapU1VTV2ra2rf+//79VVVTV/7//v1VVVNWqqqmq/z//v/+/AABUVamq/38AAAAA/7//vwAAVFWpqv9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9//z+qKlSV/3//P6oqVJX/v///qipUlf9///8AAP+//7///6oqVJX/f///AAD/v/9///8AAP+//3///wAA/7//f/+/VFWpqv9//79UVamq//////9/AID//////38AgP//////fwCA//////9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgA==")
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8m8bt"]
+albedo_color = Color(1, 0.8117647, 0.07450981, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ocuh4"]
+albedo_color = Color(0.11372549, 0.65882355, 1, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ta64b"]
+albedo_color = Color(1, 0.4745098, 0.15686275, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_53jdw"]
+albedo_color = Color(0.46666667, 0.8117647, 0.19215687, 1)
+roughness = 0.56
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0o463"]
+albedo_color = Color(0.67058825, 0.34509805, 0.9372549, 1)
+roughness = 0.56
+
+[node name="Confetti" type="Node3D" unique_id=1852064086]
+
+[node name="Streamer" type="MeshInstance3D" parent="." unique_id=1196227379]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer2" type="MeshInstance3D" parent="." unique_id=1055888091]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer3" type="MeshInstance3D" parent="." unique_id=1598353219]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer4" type="MeshInstance3D" parent="." unique_id=1097170164]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer5" type="MeshInstance3D" parent="." unique_id=1513842988]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer6" type="MeshInstance3D" parent="." unique_id=2031513102]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer7" type="MeshInstance3D" parent="." unique_id=382775780]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer8" type="MeshInstance3D" parent="." unique_id=1915071783]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer9" type="MeshInstance3D" parent="." unique_id=1899850482]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer10" type="MeshInstance3D" parent="." unique_id=1199508324]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer11" type="MeshInstance3D" parent="." unique_id=1151178731]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer12" type="MeshInstance3D" parent="." unique_id=381124460]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer13" type="MeshInstance3D" parent="." unique_id=1114590878]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer14" type="MeshInstance3D" parent="." unique_id=728619120]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer15" type="MeshInstance3D" parent="." unique_id=1348477040]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer16" type="MeshInstance3D" parent="." unique_id=1317781500]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer17" type="MeshInstance3D" parent="." unique_id=314515420]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer18" type="MeshInstance3D" parent="." unique_id=1777774401]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer19" type="MeshInstance3D" parent="." unique_id=1990145351]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer20" type="MeshInstance3D" parent="." unique_id=156968390]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer21" type="MeshInstance3D" parent="." unique_id=1553447953]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer22" type="MeshInstance3D" parent="." unique_id=1932512531]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer23" type="MeshInstance3D" parent="." unique_id=190584521]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer24" type="MeshInstance3D" parent="." unique_id=1889625061]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer25" type="MeshInstance3D" parent="." unique_id=152370872]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer26" type="MeshInstance3D" parent="." unique_id=1793436094]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer27" type="MeshInstance3D" parent="." unique_id=1692276059]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer28" type="MeshInstance3D" parent="." unique_id=57297672]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer29" type="MeshInstance3D" parent="." unique_id=1278599901]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer30" type="MeshInstance3D" parent="." unique_id=232442817]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer31" type="MeshInstance3D" parent="." unique_id=1272260285]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer32" type="MeshInstance3D" parent="." unique_id=319659466]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer33" type="MeshInstance3D" parent="." unique_id=266748383]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer34" type="MeshInstance3D" parent="." unique_id=1557041467]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer35" type="MeshInstance3D" parent="." unique_id=1081879561]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer36" type="MeshInstance3D" parent="." unique_id=1772074834]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer37" type="MeshInstance3D" parent="." unique_id=673053225]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer38" type="MeshInstance3D" parent="." unique_id=1556702566]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer39" type="MeshInstance3D" parent="." unique_id=1314847838]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer40" type="MeshInstance3D" parent="." unique_id=1726920540]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer41" type="MeshInstance3D" parent="." unique_id=1815508542]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer42" type="MeshInstance3D" parent="." unique_id=216956708]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer43" type="MeshInstance3D" parent="." unique_id=1766820600]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer44" type="MeshInstance3D" parent="." unique_id=554462872]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer45" type="MeshInstance3D" parent="." unique_id=413098503]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer46" type="MeshInstance3D" parent="." unique_id=439220664]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer47" type="MeshInstance3D" parent="." unique_id=644368703]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer48" type="MeshInstance3D" parent="." unique_id=34666761]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer49" type="MeshInstance3D" parent="." unique_id=1173611423]
+material_override = SubResource("StandardMaterial3D_kmedj")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer50" type="MeshInstance3D" parent="." unique_id=167138905]
+material_override = SubResource("StandardMaterial3D_8m8bt")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer51" type="MeshInstance3D" parent="." unique_id=376061581]
+material_override = SubResource("StandardMaterial3D_ocuh4")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer52" type="MeshInstance3D" parent="." unique_id=1932420572]
+material_override = SubResource("StandardMaterial3D_ta64b")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer53" type="MeshInstance3D" parent="." unique_id=1666225115]
+material_override = SubResource("StandardMaterial3D_53jdw")
+mesh = SubResource("ArrayMesh_tc3jy")
+
+[node name="Streamer54" type="MeshInstance3D" parent="." unique_id=389240510]
+material_override = SubResource("StandardMaterial3D_0o463")
+mesh = SubResource("ArrayMesh_tc3jy")

@@ -6,9 +6,9 @@ roughness = 0.56
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_r3gf4"]
 height = 1.0
-radial_segments = 32
+radial_segments = 16
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5p7t4"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ourpv"]
 albedo_color = Color(1, 0.94509804, 0.8352941, 1)
 roughness = 0.56
 
@@ -32,9 +32,9 @@ _surfaces = [{
 albedo_color = Color(1, 0.20784314, 0.33333334, 1)
 roughness = 0.56
 
-[sub_resource type="SphereMesh" id="SphereMesh_expv1"]
-radial_segments = 24
-rings = 12
+[sub_resource type="SphereMesh" id="SphereMesh_y4yub"]
+radial_segments = 14
+rings = 7
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8m8bt"]
 albedo_color = Color(1, 0.8117647, 0.07450981, 1)
@@ -60,84 +60,84 @@ roughness = 0.56
 albedo_color = Color(0.10980392, 0.76862746, 0.72156864, 1)
 roughness = 0.56
 
-[node name="Carousel" type="Node3D" unique_id=797825497]
+[node name="Carousel" type="Node3D" unique_id=500057711]
 
-[node name="Deck" type="MeshInstance3D" parent="." unique_id=729131391]
+[node name="Deck" type="MeshInstance3D" parent="." unique_id=1170848663]
 transform = Transform3D(2.84, 0, 0, 0, 0.32, 0, 0, 0, 2.84, 0, 0.21, 0)
 material_override = SubResource("StandardMaterial3D_xp82x")
 mesh = SubResource("CylinderMesh_r3gf4")
 
-[node name="Hub" type="MeshInstance3D" parent="." unique_id=1184072637]
+[node name="Hub" type="MeshInstance3D" parent="." unique_id=2082105776]
 transform = Transform3D(0.21, 0, 0, 0, 2.7, 0, 0, 0, 0.21, 0, 1.36, 0)
-material_override = SubResource("StandardMaterial3D_5p7t4")
+material_override = SubResource("StandardMaterial3D_ourpv")
 mesh = SubResource("CylinderMesh_r3gf4")
 
-[node name="Beam" type="MeshInstance3D" parent="." unique_id=176504535]
+[node name="Beam" type="MeshInstance3D" parent="." unique_id=2142604824]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.31, 0)
 material_override = SubResource("StandardMaterial3D_vhibn")
 mesh = SubResource("ArrayMesh_q2r27")
 
-[node name="Seat" type="MeshInstance3D" parent="." unique_id=1591787123]
+[node name="Seat" type="MeshInstance3D" parent="." unique_id=1617173241]
 transform = Transform3D(0.7, 0, 0, 0, 0.39, 0, 0, 0, 0.46, 1, 0.84, 0)
 material_override = SubResource("StandardMaterial3D_kmedj")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Beam2" type="MeshInstance3D" parent="." unique_id=1589193912]
+[node name="Beam2" type="MeshInstance3D" parent="." unique_id=1232240381]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.31, 0.8660254)
 material_override = SubResource("StandardMaterial3D_vhibn")
 mesh = SubResource("ArrayMesh_q2r27")
 
-[node name="Seat2" type="MeshInstance3D" parent="." unique_id=2004707757]
+[node name="Seat2" type="MeshInstance3D" parent="." unique_id=1656063310]
 transform = Transform3D(0.7, 0, 0, 0, 0.39, 0, 0, 0, 0.46, 0.5, 0.84, 0.8660254)
 material_override = SubResource("StandardMaterial3D_8m8bt")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Beam3" type="MeshInstance3D" parent="." unique_id=383976883]
+[node name="Beam3" type="MeshInstance3D" parent="." unique_id=1994758560]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.31, 0.8660254)
 material_override = SubResource("StandardMaterial3D_vhibn")
 mesh = SubResource("ArrayMesh_q2r27")
 
-[node name="Seat3" type="MeshInstance3D" parent="." unique_id=1227084662]
+[node name="Seat3" type="MeshInstance3D" parent="." unique_id=1390993859]
 transform = Transform3D(0.7, 0, 0, 0, 0.39, 0, 0, 0, 0.46, -0.5, 0.84, 0.8660254)
 material_override = SubResource("StandardMaterial3D_ocuh4")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Beam4" type="MeshInstance3D" parent="." unique_id=1964904547]
+[node name="Beam4" type="MeshInstance3D" parent="." unique_id=735232426]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.31, 1.2246469e-16)
 material_override = SubResource("StandardMaterial3D_vhibn")
 mesh = SubResource("ArrayMesh_q2r27")
 
-[node name="Seat4" type="MeshInstance3D" parent="." unique_id=971167995]
+[node name="Seat4" type="MeshInstance3D" parent="." unique_id=1008935966]
 transform = Transform3D(0.7, 0, 0, 0, 0.39, 0, 0, 0, 0.46, -1, 0.84, 1.2246469e-16)
 material_override = SubResource("StandardMaterial3D_ta64b")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Beam5" type="MeshInstance3D" parent="." unique_id=2116587618]
+[node name="Beam5" type="MeshInstance3D" parent="." unique_id=768378142]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.31, -0.8660254)
 material_override = SubResource("StandardMaterial3D_vhibn")
 mesh = SubResource("ArrayMesh_q2r27")
 
-[node name="Seat5" type="MeshInstance3D" parent="." unique_id=319314533]
+[node name="Seat5" type="MeshInstance3D" parent="." unique_id=2107113140]
 transform = Transform3D(0.7, 0, 0, 0, 0.39, 0, 0, 0, 0.46, -0.5, 0.84, -0.8660254)
 material_override = SubResource("StandardMaterial3D_53jdw")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Beam6" type="MeshInstance3D" parent="." unique_id=544044620]
+[node name="Beam6" type="MeshInstance3D" parent="." unique_id=430613303]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.31, -0.8660254)
 material_override = SubResource("StandardMaterial3D_vhibn")
 mesh = SubResource("ArrayMesh_q2r27")
 
-[node name="Seat6" type="MeshInstance3D" parent="." unique_id=100305965]
+[node name="Seat6" type="MeshInstance3D" parent="." unique_id=1179455867]
 transform = Transform3D(0.7, 0, 0, 0, 0.39, 0, 0, 0, 0.46, 0.5, 0.84, -0.8660254)
 material_override = SubResource("StandardMaterial3D_0o463")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Roof" type="MeshInstance3D" parent="." unique_id=214249931]
+[node name="Roof" type="MeshInstance3D" parent="." unique_id=2066298907]
 transform = Transform3D(3, 0, 0, 0, 0.73, 0, 0, 0, 3, 0, 2.42, 0)
 material_override = SubResource("StandardMaterial3D_necka")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Finial" type="MeshInstance3D" parent="." unique_id=342609158]
+[node name="Finial" type="MeshInstance3D" parent="." unique_id=33019201]
 transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, 0, 2.87, 0)
 material_override = SubResource("StandardMaterial3D_vhibn")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")

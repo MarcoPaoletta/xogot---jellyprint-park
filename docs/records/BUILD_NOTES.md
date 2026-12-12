@@ -32,3 +32,22 @@ a.free()
 - 21:11:13 · xo editor screenshot · Capture title
 - 21:11:29 · xo game eval · Play with Enter, yellow dip, bounce and four arrows
 - 21:11:35 · xo editor screenshot · Capture playable
+- 21:12:40 · xo game eval · Exercise qa using viewport input
+- 21:13:17 · xo game eval · Exercise trial using viewport input
+- 21:14:36 · xo project stop · Stop route after Flower exposed swapped mixes
+- 21:15:11 · xo eval --file · Install gameplay and interface scripts
+- 21:15:12 · xo eval --file · Compose five plazas, camera, lighting and score
+- 21:15:15 · xo project run · Test lighting, recipes, details and reveal
+- 21:15:23 · xo editor screenshot · Capture welcome
+- 21:15:24 · xo game eval · Exercise qa using viewport input
+- 21:15:48 · xo game eval · Exercise key using viewport input
+- 21:16:44 · xo activate  · Bring Jellyprint Park forward for capture
+- 21:18:06 · xo game eval · Exercise pace using viewport input
+- 21:18:45 · xo project stop · Stop for foliage batching and reveal adjustment
+- 21:19:08 · xo eval --file · Install gameplay and interface scripts
+- 21:19:10 · xo eval --file · Compose five plazas, camera, lighting and score
+- 21:19:12 · xo project run · Test lighting, recipes, details and reveal
+- 21:19:20 · xo editor screenshot · Capture main-menu
+- 21:19:22 · xo game eval · Exercise qa using viewport input
+- 21:19:47 · xo game eval · Exercise pace using viewport input
+- 21:20:15 · xo game eval · Exercise touch using viewport input

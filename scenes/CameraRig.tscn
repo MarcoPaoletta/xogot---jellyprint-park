@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b62rl3hm31yc7"]
 
-[node name="CameraRig" type="Node3D" unique_id=109052492]
+[node name="CameraRig" type="Node3D" unique_id=91080661]
 
-[node name="Lens" type="Camera3D" parent="." unique_id=1795259329]
-transform = Transform3D(1, 0, 0, 0, 0.6819984, 0.7313537, 0, -0.7313537, 0.6819984, 0, 9.65, 8.66)
+[node name="Lens" type="Camera3D" parent="." unique_id=1471958210]
+transform = Transform3D(1, 0, 0, 0, 0.69779044, 0.716302, 0, -0.716302, 0.69779044, 0, 9.5, 8.92)
 current = true
 fov = 49.0

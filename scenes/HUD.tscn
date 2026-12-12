@@ -9,7 +9,7 @@ font_weight = 800
 [sub_resource type="Theme" id="Theme_fls4u"]
 default_font = SubResource("SystemFont_qpvh6")
 
-[node name="HUD" type="Control" unique_id=396582681]
+[node name="HUD" type="Control" unique_id=1401665699]
 layout_mode = 3
 anchors_preset = 0
 anchor_right = 1.0

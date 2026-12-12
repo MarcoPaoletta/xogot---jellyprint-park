@@ -6,7 +6,7 @@ roughness = 0.56
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_r3gf4"]
 height = 1.0
-radial_segments = 32
+radial_segments = 16
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vhibn"]
 albedo_color = Color(1, 0.7058824, 0.16078432, 1)
@@ -40,24 +40,24 @@ _surfaces = [{
 "vertex_data": PackedByteArray("685zvjr+RL3cTaC+gx95vszMzLwp9qK+gx95vpxAWr3iepS+XI+CvszMzLziepS+gx95vpxAWr3iepQ+XI+CvszMzLziepQ+685zvjr+RL3cTaA+gx95vszMzLwp9qI+gx95vszMzDwp9qK+XI+CvszMzDziepS+XI+CvszMzDziepQ+gx95vszMzDwp9qI+685zvjr+RD3cTaC+gx95vpxAWj3iepS+gx95vpxAWj3iepQ+685zvjr+RD3cTaA+685zPjr+RL3cTaC+gx95PpxAWr3iepS+gx95PszMzLwp9qK+XI+CPszMzLziepS+gx95PpxAWr3iepQ+XI+CPszMzLziepQ+685zPjr+RL3cTaA+gx95PszMzLwp9qI+gx95PszMzDwp9qK+XI+CPszMzDziepS+XI+CPszMzDziepQ+gx95PszMzDwp9qI+685zPjr+RD3cTaC+gx95PpxAWj3iepS+gx95PpxAWj3iepQ+685zPjr+RD3cTaA+9ihcvpxAWr0p9qK+9ihcvrgehb3iepS+9ihcPpxAWr0p9qK+9ihcPrgehb3iepS+9ihcvrgehb3iepQ+9ihcPrgehb3iepQ+9ihcvpxAWr0p9qI+9ihcPpxAWr0p9qI+9ihcvpxAWj0p9qK+9ihcvrgehT3iepS+9ihcPpxAWj0p9qK+9ihcPrgehT3iepS+9ihcvrgehT3iepQ+9ihcPrgehT3iepQ+9ihcvpxAWj0p9qI+9ihcPpxAWj0p9qI+9ihcvszMzLzD9ai+9ihcvszMzDzD9ai+9ihcPszMzLzD9ai+9ihcPszMzDzD9ai+9ihcvszMzLzD9ag+9ihcvszMzDzD9ag+9ihcPszMzLzD9ag+9ihcPszMzDzD9ag+qiqqKv8//78AAP+/VFWpqv8//z9UVVTVAAD/f/9//7//P/8/VFVU1QAA/3//f/+/VVVUVegi5+L/P/9/qqqpqgAA/79UVamqAAD/f/9//78AAP9//3//v/8//3+qqqmqqipU1f8//5//P/+/VFWqqv8//79UVaqqVVWqqv9//59U1aoq/3//n/+//z9UVaqq////v6qqqar///9//3//v/+//z9UVaqq////f/9//7+pqlRV/z//n/+//39UVamq////v6qqqar///9//3//v////3//f/+//7//f1RVqapU1VTV6CLn4v+//79UVVTV/7//v1RVVNWpqqqq/z//v/+/AABUVaqq/38AAAAA/7//vwAAVFWqqv9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9//z+qKlSV/3//P6oqVJX/v///qipUlf9///8AAP+//7///6oqVJX/f///AAD/v/9///8AAP+//3///wAA/7//f/+/VFWqqv9//79UVaqq//////9/AID//////38AgP//////fwCA//////9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgA==")
 }]
 
-[node name="Seesaw" type="Node3D" unique_id=524736290]
+[node name="Seesaw" type="Node3D" unique_id=2028060373]
 
-[node name="Hub" type="MeshInstance3D" parent="." unique_id=1522477555]
+[node name="Hub" type="MeshInstance3D" parent="." unique_id=1378136070]
 transform = Transform3D(0.57, 0, 0, 0, 0.68, 0, 0, 0, 0.57, 0, 0.34, 0)
 material_override = SubResource("StandardMaterial3D_necka")
 mesh = SubResource("CylinderMesh_r3gf4")
 
-[node name="Beam" type="MeshInstance3D" parent="." unique_id=1119398630]
+[node name="Beam" type="MeshInstance3D" parent="." unique_id=390069959]
 transform = Transform3D(0.2619506, 0.9650813, 0, -0.9650813, 0.2619506, 0, 0, 0, 1, 0, 0.67999995, 0)
 material_override = SubResource("StandardMaterial3D_vhibn")
 mesh = SubResource("ArrayMesh_jedf7")
 
-[node name="Seat" type="MeshInstance3D" parent="." unique_id=2021334985]
+[node name="Seat" type="MeshInstance3D" parent="." unique_id=1013831837]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.22, 0.48, 0)
 material_override = SubResource("StandardMaterial3D_xp82x")
 mesh = SubResource("ArrayMesh_lv3pc")
 
-[node name="Seat2" type="MeshInstance3D" parent="." unique_id=1014094940]
+[node name="Seat2" type="MeshInstance3D" parent="." unique_id=1294155764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.22, 1.14, 0)
 material_override = SubResource("StandardMaterial3D_xp82x")
 mesh = SubResource("ArrayMesh_lv3pc")

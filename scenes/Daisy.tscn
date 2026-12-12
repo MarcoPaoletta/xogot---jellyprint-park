@@ -1,50 +1,50 @@
 [gd_scene format=3 uid="uid://csuh5x4phjoun"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5p7t4"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ourpv"]
 albedo_color = Color(1, 0.94509804, 0.8352941, 1)
 roughness = 0.56
 
-[sub_resource type="SphereMesh" id="SphereMesh_expv1"]
-radial_segments = 24
-rings = 12
+[sub_resource type="SphereMesh" id="SphereMesh_y4yub"]
+radial_segments = 14
+rings = 7
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vhibn"]
 albedo_color = Color(1, 0.7058824, 0.16078432, 1)
 roughness = 0.56
 
-[node name="Daisy" type="Node3D" unique_id=1145792628]
+[node name="Daisy" type="Node3D" unique_id=875051498]
 
-[node name="Petal" type="MeshInstance3D" parent="." unique_id=654869060]
+[node name="Petal" type="MeshInstance3D" parent="." unique_id=902101783]
 transform = Transform3D(0.15, 0, 0, 0, 0.11, 0, 0, 0, 0.15, 0.13, 0.16, 0)
-material_override = SubResource("StandardMaterial3D_5p7t4")
-mesh = SubResource("SphereMesh_expv1")
+material_override = SubResource("StandardMaterial3D_ourpv")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Petal2" type="MeshInstance3D" parent="." unique_id=1317853048]
+[node name="Petal2" type="MeshInstance3D" parent="." unique_id=227140791]
 transform = Transform3D(0.15, 0, 0, 0, 0.11, 0, 0, 0, 0.15, 0.065, 0.16, 0.1125833)
-material_override = SubResource("StandardMaterial3D_5p7t4")
-mesh = SubResource("SphereMesh_expv1")
+material_override = SubResource("StandardMaterial3D_ourpv")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Petal3" type="MeshInstance3D" parent="." unique_id=976906899]
+[node name="Petal3" type="MeshInstance3D" parent="." unique_id=1809491936]
 transform = Transform3D(0.15, 0, 0, 0, 0.11, 0, 0, 0, 0.15, -0.065, 0.16, 0.1125833)
-material_override = SubResource("StandardMaterial3D_5p7t4")
-mesh = SubResource("SphereMesh_expv1")
+material_override = SubResource("StandardMaterial3D_ourpv")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Petal4" type="MeshInstance3D" parent="." unique_id=327013371]
+[node name="Petal4" type="MeshInstance3D" parent="." unique_id=631183457]
 transform = Transform3D(0.15, 0, 0, 0, 0.11, 0, 0, 0, 0.15, -0.13, 0.16, 1.5920408e-17)
-material_override = SubResource("StandardMaterial3D_5p7t4")
-mesh = SubResource("SphereMesh_expv1")
+material_override = SubResource("StandardMaterial3D_ourpv")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Petal5" type="MeshInstance3D" parent="." unique_id=1842192174]
+[node name="Petal5" type="MeshInstance3D" parent="." unique_id=814950428]
 transform = Transform3D(0.15, 0, 0, 0, 0.11, 0, 0, 0, 0.15, -0.065, 0.16, -0.1125833)
-material_override = SubResource("StandardMaterial3D_5p7t4")
-mesh = SubResource("SphereMesh_expv1")
+material_override = SubResource("StandardMaterial3D_ourpv")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Petal6" type="MeshInstance3D" parent="." unique_id=1489253150]
+[node name="Petal6" type="MeshInstance3D" parent="." unique_id=1790255275]
 transform = Transform3D(0.15, 0, 0, 0, 0.11, 0, 0, 0, 0.15, 0.065, 0.16, -0.1125833)
-material_override = SubResource("StandardMaterial3D_5p7t4")
-mesh = SubResource("SphereMesh_expv1")
+material_override = SubResource("StandardMaterial3D_ourpv")
+mesh = SubResource("SphereMesh_y4yub")
 
-[node name="Heart" type="MeshInstance3D" parent="." unique_id=1184908535]
+[node name="Heart" type="MeshInstance3D" parent="." unique_id=2110900130]
 transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0, 0.2, 0)
 material_override = SubResource("StandardMaterial3D_vhibn")
-mesh = SubResource("SphereMesh_expv1")
+mesh = SubResource("SphereMesh_y4yub")

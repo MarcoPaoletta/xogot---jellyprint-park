@@ -39,7 +39,7 @@ BYYBYYB
 ..GGGG..
 ...GG...
 ~~~
-### Heart · 9 · 75 / 110 · climbing frame
+### Heart · 9 · 82 / 110 · climbing frame
 ~~~
 .PP...PP.
 PRRP.PRRP
@@ -51,7 +51,7 @@ PRRRRRRRP
 ....P....
 .........
 ~~~
-### Fox · 10 · 110 / 165 · carousel
+### Fox · 10 · 123 / 165 · carousel
 ~~~
 O........O
 OO......OO

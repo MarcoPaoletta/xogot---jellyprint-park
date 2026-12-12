@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://0ixxaotxvrca"]
 
 [ext_resource type="PackedScene" uid="uid://dndbc7jtdu6tr" path="res://scenes/Park.tscn" id="1_sae6b"]
+[ext_resource type="PackedScene" uid="uid://c2417mlnwgip1" path="res://scenes/Bloom.tscn" id="2_cu84a"]
 [ext_resource type="PackedScene" uid="uid://br7jcjg6ep4ik" path="res://scenes/Grid8.tscn" id="2_pk8at"]
 
-[node name="Flower" type="Node3D" unique_id=891075411]
+[node name="Flower" type="Node3D" unique_id=1419353919]
 
-[node name="Park" type="Node3D" parent="." unique_id=344549029 instance=ExtResource("1_sae6b")]
+[node name="Park" type="Node3D" parent="." unique_id=1647866565 instance=ExtResource("1_sae6b")]
 
-[node name="Grid" type="Node3D" parent="." unique_id=1277733643 instance=ExtResource("2_pk8at")]
+[node name="Detail" type="Node3D" parent="." unique_id=1336189928 instance=ExtResource("2_cu84a")]
+visible = false
+
+[node name="Grid" type="Node3D" parent="." unique_id=2045589988 instance=ExtResource("2_pk8at")]

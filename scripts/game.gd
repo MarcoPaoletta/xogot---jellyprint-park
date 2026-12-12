@@ -54,10 +54,10 @@ const BOARDS = [
 ]
 const NAMES = ["Sun","Fish","Flower","Heart","Fox"]
 const PRIZES = ["Swings","Slide","Seesaw","Ladder","Carousel"]
-const LIMITS = [[38,58],[50,76],[60,90],[75,110],[110,165]]
+const LIMITS = [[38,58],[50,76],[60,90],[82,110],[123,165]]
 const PALETTE = ["fff0dc","ff3555","ffcf13","1da8ff","ff7928","77cf31","ab58ef"]
 const INKS = ["Dry","Red","Yellow","Blue","Orange","Green","Purple"]
-const BASE = Vector3(0,9.65,8.66)
+const BASE = Vector3(0,9.5,8.92)
 const SAVE = "user://postcards.cfg"
 var mode = "title"
 var back = "title"
@@ -96,6 +96,11 @@ var pending = ""
 var tip = ""
 var tip_time = 0.0
 var guides = true
+var detail
+var party
+var ride_scale = [1.15,1.15,.73,.87,1.0]
+var fresh = false
+var reveal_from = Vector3.ZERO
 @onready var camera = $CameraRig/Lens
 @onready var hud = $HUD
 
@@ -130,6 +135,12 @@ func setup(index):
 	for id in NAMES: get_node(id).visible=id==NAMES[level]
 	var scene=get_node(NAMES[level])
 	park=scene.get_node("Park")
+	detail=scene.get_node("Detail")
+	detail.visible=false
+	party=park.get_node("Confetti")
+	party.visible=false
+	$Sunshine.light_color=Color(["fff1da","e4faff","ffebdf","ffdcdc","ffe5be"][level])
+	$Afternoon.environment.ambient_light_color=Color(["fff5ff","dffaff","fff4dc","ffe3ff","ffeede"][level])
 	grid=scene.get_node("Grid")
 	hero=park.get_node("Jelly")
 	wells=[park.get_node("Red"),park.get_node("Yellow"),park.get_node("Blue")]
@@ -138,8 +149,11 @@ func setup(index):
 			if part.name.begins_with("Paint") or part.name.begins_with("Bubble") or part.name=="Pool":
 				part.material_override=paints[i+1]
 	for i in 5:
-		park.get_node(PRIZES[i]).visible=best[i]>0 or i<2
+		var ride=park.get_node(PRIZES[i])
+		ride.visible=best[i]>0 or i<2
+		ride.scale=Vector3.ONE*ride_scale[i]*(.72 if best[i]==0 else 1.0)
 	for pet in park.get_node("Crowd").get_children():
+		pet.rotation.x=-.28
 		var player=pet.get_node("AnimationPlayer")
 		player.play("clip")
 		player.seek(pet.get_index()*.18,true)
@@ -158,9 +172,10 @@ func setup(index):
 	tip_time=0
 	cell=Vector2i(n/2,n-1)
 	camera.position=BASE
-	camera.rotation_degrees.x=-47
+	camera.rotation_degrees.x=-45.75
 	hero.position=point(cell)
 	hero.rotation.x=-.47
+	hero.rotation.y=0
 	hero.visible=true
 	park.get_node("Splash").visible=false
 	for i in 100:
@@ -221,7 +236,14 @@ func stamp():
 		var tile=grid.get_child(idx)
 		tile.get_node("Porcelain").material_override=paints[ink]
 		tile.get_node("Guide").visible=goal!=ink
-		if goal==ink:done+=1
+		if goal==ink:
+			done+=1
+			if float(done)/total>=.55:
+				detail.visible=true
+				for accent in detail.get_children():
+					var col=clampi(floori((accent.position.x+4)*n/8),0,n-1)
+					var row=clampi(floori((accent.position.z+4)*n/8),0,n-1)
+					accent.visible=painted[row*n+col]==target[row*n+col]
 		else:note("Try "+INKS[goal].to_lower()+" here")
 	left-=1
 	burst(hero.position,ink)
@@ -241,6 +263,9 @@ func burst(where,c):
 
 func finish():
 	stars=3 if hops<=LIMITS[level][0] else (2 if hops<=LIMITS[level][1] else 1)
+	fresh=best[level]==0
+	reveal_from=camera.position
+	party.visible=true
 	best[level]=maxi(best[level],stars)
 	var cfg=ConfigFile.new()
 	for i in 5:cfg.set_value("stars",NAMES[i],best[i])
@@ -260,7 +285,7 @@ func animate_hop(dt):
 	if dip and old<.5 and t>=.5:
 		ink=dip
 		if previous and previous!=dip:
-			ink=previous+dip+1
+			ink={3:4, 4:6, 5:5}[previous+dip]
 			previous=0
 		else:previous=dip
 		left=5
@@ -270,6 +295,7 @@ func animate_hop(dt):
 	if t>=1:
 		duration=0
 		if not dip:
+			tip_time=0
 			previous=0
 			stamp()
 		hud.queue_redraw()
@@ -289,22 +315,36 @@ func _process(dt):
 		act(key)
 	var size_factor=minf(1.19,8.6/n)
 	hero.scale=Vector3(1-stretch*.6,1+stretch,1-stretch*.6)*size_factor
+	if mode in ["title","select"]:
+		hero.position=Vector3(-3.86,.21+.25*absf(sin(elapsed*2.4)),2.58)
+		hero.scale*=1.61
+		hero.rotation.y=.32
 	if mode=="reveal":
 		reveal+=dt
 		var t=smoothstep(.12,2.1,reveal)
-		camera.position=camera.position.lerp(Vector3(0,11.5,.01),minf(1,dt*5*t))
-		camera.rotation_degrees.x=lerpf(-47,-89.95,t)
+		camera.position=reveal_from.lerp(Vector3(0,13.42,-1.2),t)
+		park.get_node(PRIZES[level]).scale=Vector3.ONE*ride_scale[level]*smoothstep(0,.4,reveal)
+		for flake in party.get_children():
+			var i=flake.get_index()
+			var age=fmod(reveal+i*.13,2.25)
+			flake.position=Vector3((4.2+sin(i*3.7)*1.45)*(-1 if i%2 else 1),.15+sin(age*PI/2.25)*4.5,-4.5+age*4)
+			flake.rotation=Vector3(age*6,i,age*4+i)
+		party.visible=reveal<3.2
+		camera.rotation_degrees.x=lerpf(-45.75,-89.95,t)
 		hero.scale*=maxf(.001,1-t*2)
-		if reveal>3.35:menu("results")
+		if reveal>3.95:menu("results")
 	elif mode!="results":
-		camera.position=camera.position.lerp(BASE+Vector3(hero.position.x*.085,0,hero.position.z*.08) if not dip else BASE,1-exp(-dt*4))
+		camera.position=camera.position.lerp(BASE+Vector3(hero.position.x*.085,0,hero.position.z*.08) if not dip or not duration else BASE,1-exp(-dt*4))
 	hero.rotation.y=lerpf(hero.rotation.y,0,dt*4)
 	for pet in park.get_node("Crowd").get_children():
 		var phase=elapsed*4+pet.get_index()*1.37
 		pet.position.y=.17+(.56*absf(sin(phase*1.6)) if reveal>0 else .055*sin(phase))
 		pet.rotation.z=sin(phase)*.07
+		pet.rotation.x=-.28-.68*smoothstep(.1,2.1,reveal)
 		var player=pet.get_node("AnimationPlayer")
 		if not player.is_playing():player.play("clip")
+	if best[4]:park.get_node("Carousel").rotation.y=elapsed*.71
+	if best[2]:park.get_node("Seesaw").rotation.z=.15*sin(elapsed*2.5)
 	for well in wells:
 		for j in 3:
 			well.get_child(well.get_child_count()-1-j).position.y=1.43-.12*j+.094*sin(elapsed*5+j*2)
@@ -342,7 +382,7 @@ func choose():
 		"Settings":
 			back=mode
 			menu("settings")
-		"Home":menu("title"); setup(0); menu("title")
+		"Home":setup(0); menu("title")
 		"Resume":menu("play")
 		"Retry","Replay":setup(level)
 		"Next park":setup(level+1)

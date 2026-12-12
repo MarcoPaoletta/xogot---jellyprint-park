@@ -2,10 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://dndbc7jtdu6tr" path="res://scenes/Park.tscn" id="1_431eu"]
 [ext_resource type="PackedScene" uid="uid://u8c2vdxrts00" path="res://scenes/Grid7.tscn" id="2_02ob7"]
+[ext_resource type="PackedScene" uid="uid://c4ymg52vmnj66" path="res://scenes/Minnow.tscn" id="2_2xxte"]
 
-[node name="Fish" type="Node3D" unique_id=1578171053]
+[node name="Fish" type="Node3D" unique_id=1649888697]
 
-[node name="Park" type="Node3D" parent="." unique_id=344549029 instance=ExtResource("1_431eu")]
+[node name="Park" type="Node3D" parent="." unique_id=1647866565 instance=ExtResource("1_431eu")]
 
-[node name="Grid" type="Node3D" parent="." unique_id=1930683785 instance=ExtResource("2_02ob7")]
+[node name="Detail" type="Node3D" parent="." unique_id=1634600513 instance=ExtResource("2_2xxte")]
+visible = false
+
+[node name="Grid" type="Node3D" parent="." unique_id=1924300962 instance=ExtResource("2_02ob7")]
 transform = Transform3D(1.1428572, 0, 0, 0, 1.1428572, 0, 0, 0, 1.1428572, 0, 0, 0)

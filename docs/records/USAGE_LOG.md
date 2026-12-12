@@ -46,3 +46,23 @@ Plan limits read automatically from Codex's own session log (account wide, so an
 | :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
 | session 01a2678a | 46,420 | 0 | 2,285,312 | 17,808 | 487 | 12.0 | 2026-12-11T23:57 | 2026-12-12T00:11 |
 | **All sessions** | 46,420 | 0 | 2,285,312 | 17,808 | 487 | | | |
+
+## Color fixes and visual pass
+Snapshot at 2026-12-12 00:17 UTC (21:17 -0300 local). Sessions counted from 2026-12-11T20:56.
+
+Plan limits read automatically from Codex's own session log (account wide, so an upper bound for this build): five hour window: 21.0% used, resets 2026-12-12 01:56 local; weekly window: 28.0% used, resets 2026-12-16 19:10 local; as Codex reported at 2026-12-12T00:17:30.330Z.
+
+| Session | Input (uncached) | Cache write | Cache read | Output (reasoning incl.) | Reasoning | Account used % (context) | First | Last |
+| :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
+| session 01a2678a | 66,550 | 0 | 5,454,720 | 27,826 | 1,585 | 21.0 | 2026-12-11T23:57 | 2026-12-12T00:17 |
+| **All sessions** | 66,550 | 0 | 5,454,720 | 27,826 | 1,585 | | | |
+
+## Garden batching and recorded Fox
+Snapshot at 2026-12-12 00:20 UTC (21:20 -0300 local). Sessions counted from 2026-12-11T20:56.
+
+Plan limits read automatically from Codex's own session log (account wide, so an upper bound for this build): five hour window: 27.0% used, resets 2026-12-12 01:56 local; weekly window: 29.0% used, resets 2026-12-16 19:10 local; as Codex reported at 2026-12-12T00:20:12.958Z.
+
+| Session | Input (uncached) | Cache write | Cache read | Output (reasoning incl.) | Reasoning | Account used % (context) | First | Last |
+| :-- | --: | --: | --: | --: | --: | --: | :-- | :-- |
+| session 01a2678a | 78,033 | 0 | 7,539,200 | 31,614 | 2,307 | 27.0 | 2026-12-11T23:57 | 2026-12-12T00:20 |
+| **All sessions** | 78,033 | 0 | 7,539,200 | 31,614 | 2,307 | | | |

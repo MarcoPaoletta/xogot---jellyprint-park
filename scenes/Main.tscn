@@ -18,7 +18,7 @@ ambient_light_color = Color(1, 0.9607843, 1, 1)
 ambient_light_energy = 0.47
 fog_enabled = true
 fog_light_color = Color(0.7372549, 0.96862745, 1, 1)
-fog_density = 0.003
+fog_density = 0.002
 adjustment_enabled = true
 adjustment_contrast = 1.01
 adjustment_saturation = 1.1
@@ -47,50 +47,51 @@ font_weight = 800
 [sub_resource type="Theme" id="Theme_fls4u"]
 default_font = SubResource("SystemFont_qpvh6")
 
-[node name="Main" type="Node3D" unique_id=1923711851]
+[node name="Main" type="Node3D" unique_id=1574387818]
 script = ExtResource("1_q8u5g")
 
-[node name="Sun" type="Node3D" parent="." unique_id=1090642546 instance=ExtResource("2_lhr70")]
+[node name="Sun" type="Node3D" parent="." unique_id=961144102 instance=ExtResource("2_lhr70")]
 
-[node name="Fish" type="Node3D" parent="." unique_id=1578171053 instance=ExtResource("3_wp0k4")]
+[node name="Fish" type="Node3D" parent="." unique_id=1649888697 instance=ExtResource("3_wp0k4")]
 visible = false
 
-[node name="Flower" type="Node3D" parent="." unique_id=891075411 instance=ExtResource("4_bjd11")]
+[node name="Flower" type="Node3D" parent="." unique_id=1419353919 instance=ExtResource("4_bjd11")]
 visible = false
 
-[node name="Heart" type="Node3D" parent="." unique_id=1885080466 instance=ExtResource("5_qmy6f")]
+[node name="Heart" type="Node3D" parent="." unique_id=922890897 instance=ExtResource("5_qmy6f")]
 visible = false
 
-[node name="Fox" type="Node3D" parent="." unique_id=1974047895 instance=ExtResource("6_mwfav")]
+[node name="Fox" type="Node3D" parent="." unique_id=856735218 instance=ExtResource("6_mwfav")]
 visible = false
 
-[node name="CameraRig" type="Node3D" parent="." unique_id=109052492 instance=ExtResource("7_3p2gp")]
+[node name="CameraRig" type="Node3D" parent="." unique_id=91080661 instance=ExtResource("7_3p2gp")]
 
-[node name="Sunshine" type="DirectionalLight3D" parent="." unique_id=1659460908]
+[node name="Sunshine" type="DirectionalLight3D" parent="." unique_id=122955013]
 transform = Transform3D(0.809017, 0.46942618, -0.353738, 0, 0.60181504, 0.79863554, 0.58778524, -0.64610976, 0.4868786, 0, 0, 0)
 light_color = Color(1, 0.94509804, 0.85490197, 1)
 light_energy = 0.86
 shadow_enabled = true
-shadow_blur = 2.0
+shadow_opacity = 0.68
+shadow_blur = 3.0
 directional_shadow_mode = 1
 directional_shadow_max_distance = 32.0
 
-[node name="Afternoon" type="WorldEnvironment" parent="." unique_id=1432184190]
+[node name="Afternoon" type="WorldEnvironment" parent="." unique_id=1541694562]
 environment = SubResource("Environment_q8u5g")
 
-[node name="Plop" type="AudioStreamPlayer" parent="." unique_id=986483226]
+[node name="Plop" type="AudioStreamPlayer" parent="." unique_id=466661314]
 stream = SubResource("AudioStreamWAV_lhr70")
 volume_db = -6.0
 
-[node name="Cheers" type="AudioStreamPlayer" parent="." unique_id=2066934437]
+[node name="Cheers" type="AudioStreamPlayer" parent="." unique_id=757629505]
 stream = SubResource("AudioStreamWAV_wp0k4")
 volume_db = -5.0
 
-[node name="Waltz" type="AudioStreamPlayer" parent="." unique_id=910027684]
+[node name="Waltz" type="AudioStreamPlayer" parent="." unique_id=13693813]
 stream = SubResource("AudioStreamWAV_bjd11")
 volume_db = -13.0
 
-[node name="HUD" type="Control" parent="." unique_id=396582681 instance=ExtResource("8_cvmbd")]
+[node name="HUD" type="Control" parent="." unique_id=1401665699 instance=ExtResource("8_cvmbd")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

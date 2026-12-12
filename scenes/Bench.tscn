@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://yxougafmr0jp"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5p7t4"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ourpv"]
 albedo_color = Color(1, 0.94509804, 0.8352941, 1)
 roughness = 0.56
 
@@ -60,54 +60,54 @@ _surfaces = [{
 "vertex_data": PackedByteArray("+P1zv243gb12CBy9HlJ1vwrXI73XSjG9HlJ1v57Yi72QwnW87FF4vwrXI72QwnW8HlJ1v57Yi72QwnU87FF4vwrXI72QwnU8+P1zv243gb12CBw9HlJ1vwrXI73XSjE9HlJ1vwrXIz3XSjG97FF4vwrXIz2QwnW87FF4vwrXIz2QwnU8HlJ1vwrXIz3XSjE9+P1zv243gT12CBy9HlJ1v57Yiz2QwnW8HlJ1v57Yiz2QwnU8+P1zv243gT12CBw9+P1zP243gb12CBy9HlJ1P57Yi72QwnW8HlJ1PwrXI73XSjG97FF4PwrXI72QwnW8HlJ1P57Yi72QwnU87FF4PwrXI72QwnU8+P1zP243gb12CBw9HlJ1PwrXI73XSjE9HlJ1PwrXIz3XSjG97FF4PwrXIz2QwnW87FF4PwrXIz2QwnU8HlJ1PwrXIz3XSjE9+P1zP243gT12CBy9HlJ1P57Yiz2QwnW8HlJ1P57Yiz2QwnU8+P1zP243gT12CBw9exRuv6DYi73ZSjG9exRuvwrXo72QwnW8exRuP6DYi73ZSjG9exRuPwrXo72QwnW8exRuvwrXo72QwnU8exRuPwrXo72QwnU8exRuv6DYi73ZSjE9exRuP6DYi73ZSjE9exRuv6DYiz3ZSjG9exRuvwrXoz2QwnW8exRuP6DYiz3ZSjG9exRuPwrXoz2QwnW8exRuvwrXoz2QwnU8exRuPwrXoz2QwnU8exRuv6DYiz3ZSjE9exRuP6DYiz3ZSjE9exRuvwrXI72uR2G9exRuvwrXIz2uR2G9exRuPwrXI72uR2G9exRuPwrXIz2uR2G9exRuvwrXI72uR2E9exRuvwrXIz2uR2E9exRuPwrXI72uR2E9exRuPwrXIz2uR2E9qiqqKv8//78AAP+/VVWqqv8//z9VVVTVAAD/f/9//7//P/8/VVVU1QAA/3//f/+/VFVVVWOhsdD/P/9/qaqqqgAA/79VVaqqAAD/f/9//78AAP9//3//v/8//3+pqqqqqipU1f8//5//P/+/VVWqqv8//79VVaqqVFWpqv9//59U1aoq/3//n/+//z9VVaqq////v6mqqqr///9//3//v/+//z9VVaqq////f/9//7+qqlVV/z//n/+//39VVaqq////v6mqqqr///9//3//v////3//f/+//7//f1VVqqpU1VTVY6Gx0P+//79VVVTV/7//v1VVVNWqqqmq/z//v/+/AABUVamq/38AAAAA/7//vwAAVFWpqv9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9//z+qKlSV/3//P6oqVJX/v///qipUlf9///8AAP+//7///6oqVJX/f///AAD/v/9///8AAP+//3///wAA/7//f/+/VFWpqv9//79UVamq//////9/AID//////38AgP//////fwCA//////9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgA==")
 }]
 
-[node name="Bench" type="Node3D" unique_id=201959723]
+[node name="Bench" type="Node3D" unique_id=125477179]
 
-[node name="Leg" type="MeshInstance3D" parent="." unique_id=1509750361]
+[node name="Leg" type="MeshInstance3D" parent="." unique_id=1773030877]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.72, 0.255, 0)
-material_override = SubResource("StandardMaterial3D_5p7t4")
+material_override = SubResource("StandardMaterial3D_ourpv")
 mesh = SubResource("ArrayMesh_yl0yf")
 
-[node name="Support" type="MeshInstance3D" parent="." unique_id=120516233]
+[node name="Support" type="MeshInstance3D" parent="." unique_id=1916104368]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.72, 0.75, -0.26)
-material_override = SubResource("StandardMaterial3D_5p7t4")
+material_override = SubResource("StandardMaterial3D_ourpv")
 mesh = SubResource("ArrayMesh_b7sk5")
 
-[node name="Leg2" type="MeshInstance3D" parent="." unique_id=1963077761]
+[node name="Leg2" type="MeshInstance3D" parent="." unique_id=2112355107]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0.255, 0)
-material_override = SubResource("StandardMaterial3D_5p7t4")
+material_override = SubResource("StandardMaterial3D_ourpv")
 mesh = SubResource("ArrayMesh_yl0yf")
 
-[node name="Support2" type="MeshInstance3D" parent="." unique_id=538506843]
+[node name="Support2" type="MeshInstance3D" parent="." unique_id=1816289049]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0.75, -0.26)
-material_override = SubResource("StandardMaterial3D_5p7t4")
+material_override = SubResource("StandardMaterial3D_ourpv")
 mesh = SubResource("ArrayMesh_b7sk5")
 
-[node name="Seat" type="MeshInstance3D" parent="." unique_id=455819120]
+[node name="Seat" type="MeshInstance3D" parent="." unique_id=1078631019]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.53, -0.23)
 material_override = SubResource("StandardMaterial3D_jxhcq")
 mesh = SubResource("ArrayMesh_s0hsf")
 
-[node name="Back" type="MeshInstance3D" parent="." unique_id=169372616]
+[node name="Back" type="MeshInstance3D" parent="." unique_id=147085412]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, -0.195)
 material_override = SubResource("StandardMaterial3D_x7rb5")
 mesh = SubResource("ArrayMesh_mcrxp")
 
-[node name="Seat2" type="MeshInstance3D" parent="." unique_id=668539160]
+[node name="Seat2" type="MeshInstance3D" parent="." unique_id=1203494659]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.53, 0)
 material_override = SubResource("StandardMaterial3D_jxhcq")
 mesh = SubResource("ArrayMesh_s0hsf")
 
-[node name="Back2" type="MeshInstance3D" parent="." unique_id=739447335]
+[node name="Back2" type="MeshInstance3D" parent="." unique_id=1432307055]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, -0.195)
 material_override = SubResource("StandardMaterial3D_x7rb5")
 mesh = SubResource("ArrayMesh_mcrxp")
 
-[node name="Seat3" type="MeshInstance3D" parent="." unique_id=1582656497]
+[node name="Seat3" type="MeshInstance3D" parent="." unique_id=1365280916]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.53, 0.23)
 material_override = SubResource("StandardMaterial3D_jxhcq")
 mesh = SubResource("ArrayMesh_s0hsf")
 
-[node name="Back3" type="MeshInstance3D" parent="." unique_id=1282036123]
+[node name="Back3" type="MeshInstance3D" parent="." unique_id=92769862]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08, -0.195)
 material_override = SubResource("StandardMaterial3D_x7rb5")
 mesh = SubResource("ArrayMesh_mcrxp")
