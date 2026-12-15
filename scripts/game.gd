@@ -108,6 +108,12 @@ var reveal_from = Vector3.ZERO
 @onready var hud = $HUD
 
 func _ready():
+	# Compatibility combines direct light and ambient fill in sRGB.
+	# Keep the white jelly and cream tiles below clipping on WebGL.
+	if RenderingServer.get_current_rendering_method()=="gl_compatibility":
+		$Sunshine.light_energy=.28
+		$Afternoon.environment.ambient_light_energy=.24
+		$Afternoon.environment.adjustment_enabled=false
 	var cfg = ConfigFile.new()
 	if cfg.load(SAVE)==OK:
 		for i in 5: best[i]=clampi(int(cfg.get_value("stars",NAMES[i],0)),0,3)

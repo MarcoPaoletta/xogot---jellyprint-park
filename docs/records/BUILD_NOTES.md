@@ -98,3 +98,15 @@ All times are local to Buenos Aires. The bundle's xo doctor, list and editor sta
 - 22:39:59 · xo game eval · Validate Version 2 input regression suite
 - 22:40:27 · xo scene open · Restore saved Main editor tab
 - 22:40:30 · xo scene open · Restore Fox tab after Version 2 checks
+- 12:24:14 · xo eval --file · Tune Compatibility light and ambient fill
+- 12:24:16 · xo export execute · Check local WebGL lighting light1
+- 12:24:40 · xo eval --file · Tune Compatibility light and ambient fill
+- 12:24:43 · xo export execute · Check local WebGL lighting light2
+
+## Web lighting · 15 December 2026
+
+Reproduced the overexposed board in the shared build and in Chrome with Xogot’s Godot 4.8 WebGL 2 runtime on localhost. The Compatibility renderer now starts with directional energy 0.28, ambient energy 0.24 and no environment color adjustment. Mobile retains its saved scene values. The park-specific light tints and HUD stay intact.
+
+In the Sun board crop x=300–669, y=210–409 at 960 × 540, pixels with all RGB channels above 250 fell from 67,019 to 894 of 74,000. The local browser harness reported an audio PositionWorklet issue. Checks covered rendering and stamping, not audio.
+
+[Before](evidence/web/before.png) · [Sun](evidence/web/webpark0.png) · [Painted](evidence/web/stamped.png) · [Fish](evidence/web/webpark1.png) · [Flower](evidence/web/webpark2.png) · [Heart](evidence/web/webpark3.png) · [Fox](evidence/web/webpark4.png)
