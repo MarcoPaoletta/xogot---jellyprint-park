@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1ok7yjh51ra8"
 path.s3tc="res://.godot/imported/Platypus_0.png-2061e9c28c74e6abe73c6f492cab8e28.s3tc.ctex"
+path.etc2="res://.godot/imported/Platypus_0.png-2061e9c28c74e6abe73c6f492cab8e28.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/gobkit/animals-1/Platypus_0.png"
-dest_files=["res://.godot/imported/Platypus_0.png-2061e9c28c74e6abe73c6f492cab8e28.s3tc.ctex"]
+dest_files=["res://.godot/imported/Platypus_0.png-2061e9c28c74e6abe73c6f492cab8e28.s3tc.ctex", "res://.godot/imported/Platypus_0.png-2061e9c28c74e6abe73c6f492cab8e28.etc2.ctex"]
 
 [params]
 

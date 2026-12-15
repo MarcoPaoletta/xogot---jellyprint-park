@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cs1y00dllfwdq"
 path.s3tc="res://.godot/imported/Red_0.png-fea4e95c03cadd9a6ee61197a8ef2050.s3tc.ctex"
+path.etc2="res://.godot/imported/Red_0.png-fea4e95c03cadd9a6ee61197a8ef2050.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/gobkit/animals-1/Red_0.png"
-dest_files=["res://.godot/imported/Red_0.png-fea4e95c03cadd9a6ee61197a8ef2050.s3tc.ctex"]
+dest_files=["res://.godot/imported/Red_0.png-fea4e95c03cadd9a6ee61197a8ef2050.s3tc.ctex", "res://.godot/imported/Red_0.png-fea4e95c03cadd9a6ee61197a8ef2050.etc2.ctex"]
 
 [params]
 

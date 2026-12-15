@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ciu6u0bi8aadf"
 path.s3tc="res://.godot/imported/Anglerfish_0.png-a847c45196df694b5095e479d55b160f.s3tc.ctex"
+path.etc2="res://.godot/imported/Anglerfish_0.png-a847c45196df694b5095e479d55b160f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/gobkit/animals-1/Anglerfish_0.png"
-dest_files=["res://.godot/imported/Anglerfish_0.png-a847c45196df694b5095e479d55b160f.s3tc.ctex"]
+dest_files=["res://.godot/imported/Anglerfish_0.png-a847c45196df694b5095e479d55b160f.s3tc.ctex", "res://.godot/imported/Anglerfish_0.png-a847c45196df694b5095e479d55b160f.etc2.ctex"]
 
 [params]
 

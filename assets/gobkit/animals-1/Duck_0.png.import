@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7t80vpm1duwy"
 path.s3tc="res://.godot/imported/Duck_0.png-2754aad46de6eef6951abc4c13038b24.s3tc.ctex"
+path.etc2="res://.godot/imported/Duck_0.png-2754aad46de6eef6951abc4c13038b24.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/gobkit/animals-1/Duck_0.png"
-dest_files=["res://.godot/imported/Duck_0.png-2754aad46de6eef6951abc4c13038b24.s3tc.ctex"]
+dest_files=["res://.godot/imported/Duck_0.png-2754aad46de6eef6951abc4c13038b24.s3tc.ctex", "res://.godot/imported/Duck_0.png-2754aad46de6eef6951abc4c13038b24.etc2.ctex"]
 
 [params]
 

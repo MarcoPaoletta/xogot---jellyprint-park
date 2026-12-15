@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bsvlf1cs4dym2"
 path.s3tc="res://.godot/imported/Hippo_0.png-d67deabd5cde283b17c84677e7160d4f.s3tc.ctex"
+path.etc2="res://.godot/imported/Hippo_0.png-d67deabd5cde283b17c84677e7160d4f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/gobkit/animals-1/Hippo_0.png"
-dest_files=["res://.godot/imported/Hippo_0.png-d67deabd5cde283b17c84677e7160d4f.s3tc.ctex"]
+dest_files=["res://.godot/imported/Hippo_0.png-d67deabd5cde283b17c84677e7160d4f.s3tc.ctex", "res://.godot/imported/Hippo_0.png-d67deabd5cde283b17c84677e7160d4f.etc2.ctex"]
 
 [params]
 
