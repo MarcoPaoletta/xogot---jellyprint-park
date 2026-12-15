@@ -9,14 +9,18 @@ permissions:
   pages: write
   id-token: write
 jobs:
-  publish:
+  bundle:
     runs-on: ubuntu-latest
-    environment: github-pages
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: gallery
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: gallery
-      - uses: actions/deploy-pages@v4
+  publish:
+    needs: bundle
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@v5
